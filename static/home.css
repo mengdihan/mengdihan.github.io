@@ -78,7 +78,7 @@
 
 /* A compact filmstrip replaces the dots without repeating the captions. */
 .lab-home-design .home-carousel{margin-bottom:34px}
-.home-dots{position:relative;grid-area:2/1;bottom:auto;left:auto;transform:none;display:grid;grid-template-columns:repeat(5,38px);gap:10px;width:max-content;margin:16px auto 0;padding:0}
+.home-dots{position:relative;grid-area:2/1;bottom:auto;left:auto;transform:none;display:grid;grid-auto-flow:column;grid-auto-columns:38px;gap:10px;width:max-content;margin:16px auto 0;padding:0}
 .home-dots button{display:grid;place-items:center;width:38px;height:38px;min-height:38px;min-width:0;padding:2px;border:1px solid #e1e6ed;border-radius:5px;background:#fff;transition:border-color .18s,box-shadow .18s}
 .home-dots button::before{display:none}
 .lab-home-design .home-thumbnail{display:block;width:32px;height:32px;aspect-ratio:1;object-fit:cover;object-position:center;border-radius:2px;opacity:.62;transition:opacity .18s}
@@ -88,4 +88,4 @@
 @media(max-width:700px){.home-dots{gap:7px;margin-top:12px}.home-dots button{padding:2px}}
 @media(prefers-reduced-motion:reduce){.home-dots button,.lab-home-design .home-thumbnail{transition:none}}
 
-@media(pointer:coarse){.home-dots{grid-template-columns:repeat(5,44px)}.home-dots button{width:44px;height:44px;min-height:44px}}
+@media(pointer:coarse){.home-dots{grid-auto-columns:44px}.home-dots button{width:44px;height:44px;min-height:44px}}
