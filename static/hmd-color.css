@@ -374,6 +374,3 @@ body .hmd-archive,.lab-contact-layout,.lab-join-layout{box-sizing:content-box;ma
 :root body #s-content a:is([href*="doi.org/"],[href*="/doi/"],[href*="nature.com/articles/"]):is(:hover,:focus-visible) *,
 :root body #literature-main .lit-paper h2 a:is(:hover,:focus-visible),
 :root body #literature-main .lit-paper h2 a:is(:hover,:focus-visible) *{color:var(--hmd-blue)!important}
-
-:root body.lab-modern-archive #s-content.hmd-archive .news-row p a:is([href*="doi.org/"],[href*="/doi/"],[href*="nature.com/articles/"]):is(:hover,:focus-visible),
-:root body.lab-modern-archive #s-content.hmd-archive .news-row p a:is([href*="doi.org/"],[href*="/doi/"],[href*="nature.com/articles/"]):is(:hover,:focus-visible) *{color:var(--hmd-blue)!important}
