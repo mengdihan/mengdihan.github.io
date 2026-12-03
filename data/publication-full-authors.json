@@ -1711,6 +1711,24 @@
         "publisher_url": "https://www.nature.com/articles/s41467-026-79749-2",
         "publisher_url_source": "User provided on 2026-11-24; scheduled publisher availability 2026-11-30."
       }
+    },
+    "129": {
+      "title": "35 challenges in materials science being tackled by PIs under 35(ish) in 2026",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004911",
+      "authors": "Vesna Bacheva, Hedan Bai, Sophia J. Bailey, Hanna L.B. Boström, Cécile Chazot, Neil Dolinski, Katharina Ehrmann, Fabian Eisenreich, Kenichi Endo, Kent J. Griffith, Thiago Guimaraes, Mengdi Han, Anastasiia Konovalova, Evelina Liarou, Madison Mooney, Suong Nguyen, Wei Ouyang, Lewis Owen, Kostas Parkatzidis, Lucas Polo da Fonseca, Julia Rho, Alonso Rosas-Hernández, Max A. Saccone, Manisha Samanta, Naveen Sisodia, Friedrich Stricker, Songsong Tang, Yi Wan, Mingyang Wei, Wenyang Xu, Yadong Xu, Weilai Yu, Yamin Zhang, Yirui Zhang, Wenjie Zhou, Hayley Wallen, Connor Wells*",
+      "evidence": {
+        "id": 129,
+        "title": "35 challenges in materials science being tackled by PIs under 35(ish) in 2026",
+        "authors": "Vesna Bacheva, Hedan Bai, Sophia J. Bailey, Hanna L.B. Boström, Cécile Chazot, Neil Dolinski, Katharina Ehrmann, Fabian Eisenreich, Kenichi Endo, Kent J. Griffith, Thiago Guimaraes, Mengdi Han, Anastasiia Konovalova, Evelina Liarou, Madison Mooney, Suong Nguyen, Wei Ouyang, Lewis Owen, Kostas Parkatzidis, Lucas Polo da Fonseca, Julia Rho, Alonso Rosas-Hernández, Max A. Saccone, Manisha Samanta, Naveen Sisodia, Friedrich Stricker, Songsong Tang, Yi Wan, Mingyang Wei, Wenyang Xu, Yadong Xu, Weilai Yu, Yamin Zhang, Yirui Zhang, Wenjie Zhou, Hayley Wallen, Connor Wells",
+        "source": "Publisher PDF supplied by user",
+        "doi": "10.1016/j.matt.2026.103128",
+        "published": "2026-12-02",
+        "checked_on": "2026-12-03",
+        "equal_contributors": [],
+        "corresponding_authors": [
+          "Connor Wells"
+        ]
+      }
     }
   }
 }
