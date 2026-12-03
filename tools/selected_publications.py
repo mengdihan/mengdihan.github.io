@@ -27,5 +27,11 @@ def selected_paper_ids(papers, config):
         raise ValueError(f"Selected publications not found: {sorted(missing)}")
     policy = config.get("automatic_inclusion", {})
     if policy.get("enabled"):
-        manual.update(p["id"] for p in papers if p["id"] > policy.get("after_paper_id", 0) and journal_matches(p["journal"], policy))
+        excluded = set(policy.get("excluded_paper_ids", []))
+        manual.update(
+            p["id"] for p in papers
+            if p["id"] not in excluded
+            and p["id"] > policy.get("after_paper_id", 0)
+            and journal_matches(p["journal"], policy)
+        )
     return sorted(manual, reverse=True)
