@@ -1,0 +1,3376 @@
+{
+  "id": "2026-12-04",
+  "start": "2026-11-27 03:30",
+  "end": "2026-12-04 03:30",
+  "updated": "2026-12-04",
+  "publishedAt": "2026-12-03T19:50:48.709189+00:00",
+  "note": "Verified newly delivered articles and backfills. Both designated papers were first published on 30 November 2026. Publisher and Chinese Level 1/2 coverage are partial, and Science editorial-summary attribution could not be exhaustively verified. Publication dates are retained or explicitly unverified.",
+  "articles": [
+    {
+      "id": "10.1038/s41565-026-02318-7",
+      "title": "Shape-adaptive bioelectronics via reversible solid–liquid transitions",
+      "journal": "Nature Nanotechnology",
+      "date": "2026-11-30",
+      "url": "https://www.nature.com/articles/s41565-026-02318-7",
+      "authors": [
+        "Youdi Liu",
+        "Wei Liu",
+        "Sarah Ann King",
+        "Nan Li",
+        "Yahao Dai",
+        "Naisong Shan",
+        "Shinya Wai",
+        "Yang Li",
+        "Yifan Tao",
+        "Sean Lee",
+        "Shilei Dai",
+        "Songsong Li",
+        "Joseph Strzalka",
+        "Xiaoyang Wu",
+        "Ibrahim T. Ozbolat",
+        "Sihong Wang"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 3,
+      "topics": [
+        "Biointerfaces",
+        "Flexible electronics",
+        "Electrophysiology"
+      ],
+      "summary": "Supramolecular networks temporarily flow when nanoscale crystalline crosslinks melt near 42 °C, then solidify again against irregular tissue. The approach covers substrates, conductors and semiconductors. Psoriatic-skin measurements showed approximately 96% lower area-specific electrode impedance than a commercial gel electrode and enabled ECG recording where a conventional stretchable film struggled.",
+      "readingBasis": "Publisher metadata, abstract and accessible figure captions (Figs. 1–5); subscription main text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s41565-026-02318-7"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41565-026-02318-7"
+    },
+    {
+      "id": "10.1038/s41467-026-79749-2",
+      "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
+      "journal": "Nature Communications",
+      "date": "2026-11-30",
+      "url": "https://www.nature.com/articles/s41467-026-79749-2",
+      "authors": [
+        "Yaozheng Wang",
+        "Wen Fan",
+        "Yiran Wang",
+        "Jingyan Zhang",
+        "Jie Xu",
+        "Pengcheng Zhao",
+        "Zehua Xiang",
+        "Xiaowen Zhang",
+        "Shaotong Zhang",
+        "Ruyue Zhong",
+        "Xiang Lin",
+        "Zhongyi Nie",
+        "Yuefang Zhao",
+        "Kedong Wu",
+        "Denghua Wu",
+        "Chong Zhang",
+        "Yipeng Lu",
+        "Guoqing Cui",
+        "Mengdi Han"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 3,
+      "topics": [
+        "Tactile sensing",
+        "Clinical palpation",
+        "Magnetic sensing",
+        "Robotic tactile perception"
+      ],
+      "summary": "A wireless glove combines tri-axial Hall sensors with interchangeable magnetic elastomer modules to measure normal force, shear, torque, modulus and curvature. For two rotator-cuff tests, each with 20 paired measurements from 10 patients, the mean differences from a dynamometer were 0.25 ± 0.90 N and −0.03 ± 0.90 N (mean ± SD). Fingertip shear distinguished vessel entry from complete perforation in a rat model.",
+      "readingBasis": "Open publisher abstract and main-text Results on system performance, rotator-cuff examinations and vascular puncture; Figs. 1, 4 and 5 reviewed; supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s41467-026-79749-2"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41467-026-79749-2"
+    },
+    {
+      "id": "10.21203/rs.3.rs-10967906/v1",
+      "title": "A wearable acoustoelectric platform based on collective electromechanical of stochastic activation for localized deep-brain neuromodulation",
+      "journal": "Research Square - Nature Portfolio",
+      "date": "2026-11-30",
+      "url": "https://www.researchsquare.com/article/rs-10967906/v1",
+      "authors": [
+        "Hongsong Fan",
+        "Junzhong Jiang",
+        "Yu Sheng Zhang",
+        "Chengheng Wu",
+        "Hongyu Yin",
+        "Xiaoyang Wu",
+        "Mingze Zeng",
+        "Xiaoyin Liu",
+        "Jialu Li",
+        "Jie Ding",
+        "Dan Wei",
+        "Jing Sun",
+        "Chwee Teck Lim"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Ultrasound",
+        "Neural interfaces",
+        "Wearables"
+      ],
+      "summary": "This preprint combines a wearable ultrasound source with hollow piezoelectric transducers. The authors report a rise in output potential from 0.053 to 0.424 mV and demonstrate localized stimulation in freely moving mice. The work provides a comparison for evaluating wearable excitation under movement.",
+      "readingBasis": "Research Square v1 abstract, date, full author panel and visible Nature Portfolio label; full text not reviewed.",
+      "evidenceSources": [
+        "https://www.researchsquare.com/article/rs-10967906/v1"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.21203/rs.3.rs-10967906/v1"
+    },
+    {
+      "id": "10.1016/j.matt.2026.103012",
+      "title": "A continuous fiber model for giant magnetoelasticity in soft matter",
+      "journal": "Matter",
+      "date": "2026-09-10",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590238526003759",
+      "authors": [
+        "Zhaoqi Duan",
+        "Yihao Zhou",
+        "Xiujun Fan",
+        "Songyue Chen",
+        "Yizhuo Xu",
+        "Rui Guo",
+        "Xinkai Xu",
+        "Xiao Wan",
+        "Yang Luo",
+        "Xiao Xiao",
+        "Jun Chen"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article",
+      "relevance": 3,
+      "topics": [
+        "Magnetomechanics",
+        "Soft materials",
+        "Mechanical sensing"
+      ],
+      "summary": "The study replaces wavy particle chains with an equivalent continuous-fiber representation to explain how microstructure drives giant magnetoelasticity. It offers a mechanics-based comparison for designing chain alignment in soft magnetic sensors.",
+      "readingBasis": "Publisher abstract, highlights, authors and first-online date; full text not reviewed.",
+      "evidenceSources": [
+        "https://www.sciencedirect.com/science/article/pii/S2590238526003759"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1016/j.matt.2026.103012",
+      "backfill": true
+    },
+    {
+      "id": "10.1016/j.bios.2026.119201",
+      "title": "Flexible pressure sensor with ordered three-level pyramid microstructures for high-sensitivity and wide-range human body perception applications",
+      "journal": "Biosensors and Bioelectronics",
+      "date": "2026-09-06",
+      "url": "https://www.sciencedirect.com/science/article/pii/S095656632600833X",
+      "authors": [
+        "Wenting Zhang",
+        "Xiaoyu Zhao",
+        "Yaxin Wang",
+        "Kong Zhe",
+        "Jian Zhang",
+        "Yongjun Zhang",
+        "Li Wang",
+        "Renxian Gao",
+        "Kun Zhang",
+        "Rufei Cui",
+        "Haijiao Shen",
+        "Fengyi Zhang",
+        "Jiahong Wen",
+        "Qifeng Du",
+        "Daoyi Miao"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article",
+      "relevance": 2,
+      "topics": [
+        "Tactile sensing",
+        "Pressure sensing",
+        "Microfabrication"
+      ],
+      "summary": "An ordered three-level pyramidal interface stages electrical contact, with a reported pressure range up to 800 kPa and stable performance over 10,000 cycles. The result is a geometry-based comparator for maintaining both sensitivity and range in tactile sensors.",
+      "readingBasis": "Publisher abstract and PubMed author list and electronic article date; full text not reviewed.",
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42702175/"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1016/j.bios.2026.119201",
+      "backfill": true
+    },
+    {
+      "id": "10.1126/science.aec6049",
+      "title": "A universal platform for semiconducting hydrogels and circuits",
+      "journal": "Science",
+      "date": null,
+      "url": "https://doi.org/10.1126/science.aec6049",
+      "authors": [
+        "Xiran Pan",
+        "Yiheng Chen",
+        "Mo Yang",
+        "Yuying Wu",
+        "Wenxi Sun",
+        "Yuting Zheng",
+        "Zhibo Ren",
+        "Peiyun Li",
+        "Xinyue Wang",
+        "Chengyu Wang",
+        "Simin Liang",
+        "Biqin Yang",
+        "Bingqi Wang",
+        "Yuda Wu",
+        "Xun Lei",
+        "Zhiyuan Xiong",
+        "Yu-Qing Zheng",
+        "Xiaochuan Dai",
+        "Zhi Zhang",
+        "Jian Pei",
+        "Ting Lei"
+      ],
+      "authorsComplete": true,
+      "type": "Article (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Hydrogel electronics",
+        "Biointerfaces",
+        "Microfabrication"
+      ],
+      "summary": "A materials and fabrication platform patterns semiconducting hydrogels at 800 nm and reaches 167,000 transistors per square centimetre. The authors report elastic hydrogel circuits with more than 400-fold biosignal amplification and metabolite detection at 900 pM. These are distinct demonstrations, and the abstract does not establish a long-term implantation benchmark.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.leigroup.cn/publication.html",
+        "https://api.crossref.org/journals/0036-8075/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0036-8075/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/science.aec6049",
+      "dateLabel": "Publication date unverified"
+    },
+    {
+      "id": "10.1126/science.aec3435",
+      "title": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+      "journal": "Science",
+      "date": null,
+      "url": "https://doi.org/10.1126/science.aec3435",
+      "authors": [
+        "Mingrui Jiang",
+        "Keyi Shan",
+        "Zhiyuan Du",
+        "Bofan Yang",
+        "Rui Qiu",
+        "Yunwei Tong",
+        "Chengping He",
+        "Zefan Li",
+        "Yu Xiao",
+        "Ruibin Mao",
+        "Peiyi He",
+        "Peng Lin",
+        "Can Li"
+      ],
+      "authorsComplete": true,
+      "type": "Article (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Signal reconstruction",
+        "Edge computing"
+      ],
+      "summary": "A back-end-of-line-compatible memristor chip carries out optimization in its continuous analog dynamics. The 96-spin prototype demonstrated all-to-all Max-Cut solving; this provides a hardware precedent for edge optimization, while magnetic inverse problems were outside the experiment.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0036-8075/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0036-8075/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/science.aec3435",
+      "dateLabel": "Publication date unverified"
+    },
+    {
+      "id": "10.1126/scitranslmed.aee9231",
+      "title": "Precision imaging drug trials to assess target engagement of CNS therapeutics",
+      "journal": "Science Translational Medicine",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1126/scitranslmed.aee9231",
+      "authors": [
+        "Joshua S Siegel",
+        "Benjamin P Kay",
+        "Russell T Shinohara",
+        "Subha Subramanian",
+        "Seth C Hopkins",
+        "Leanne Williams",
+        "Eric J Lenze",
+        "Dardo Tomasi",
+        "Nora D Volkow",
+        "William Z Potter",
+        "Charles F Zorumski",
+        "David M Holtzman",
+        "Steven M Paul",
+        "Nico U F Dosenbach"
+      ],
+      "authorsComplete": true,
+      "type": "Review / Perspective (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Imaging",
+        "Longitudinal monitoring"
+      ],
+      "summary": "This perspective combines subject-specific functional maps and repeated pre- and post-treatment fMRI to control for anatomical and day-to-day variability. The same experimental design can inform assessments of target engagement in small cohorts.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1946-6234/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1946-6234/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A1946-6234+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/scitranslmed.aee9231"
+    },
+    {
+      "id": "10.1126/scirobotics.aeh6743",
+      "title": "Beyond single metrics: Toward multidimensional mobility in wearable robotics",
+      "journal": "Science Robotics",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1126/scirobotics.aeh6743",
+      "authors": [
+        "Maegan Tucker",
+        "Patrick Slade",
+        "Max Shepherd",
+        "Meghan E Huber",
+        "Gregory S Sawicki",
+        "Aaron J Young",
+        "Elliott Rouse"
+      ],
+      "authorsComplete": true,
+      "type": "Perspective (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Wearable robotics",
+        "Human-machine interfaces"
+      ],
+      "summary": "The authors propose using multiple objectives in human-in-the-loop control of wearable robots, including mobility stability and adaptability alongside energetic cost. It is a useful framework for selecting outcomes when evaluating feedback from wearable sensors.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/2470-9476/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2470-9476/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A2470-9476+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/scirobotics.aeh6743"
+    },
+    {
+      "id": "10.1126/sciadv.aei1803",
+      "title": "Transient symbiotic monofiber platform enables wireless delivery of biomimetic spiking signals for neuromodulation and cardiac pacing",
+      "journal": "Science Advances",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1126/sciadv.aei1803",
+      "authors": [
+        "Lin Luo",
+        "Tian Le",
+        "Engui Wang",
+        "Yongfang Ren",
+        "Min Gu",
+        "Xiangjie Xu",
+        "Zhipeng Qu",
+        "Chang Zhu",
+        "Hui Li",
+        "Sijing Cheng",
+        "Hongxia Niu",
+        "Xu Wu",
+        "Lingling Xu",
+        "Xinmu Li",
+        "Xia Wang",
+        "Yiran Hu",
+        "Wei Hua",
+        "Xiangbin Pan",
+        "Zhou Li",
+        "Han Ouyang"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article",
+      "relevance": 3,
+      "topics": [
+        "Bioresorbable implants",
+        "Wireless power",
+        "Neural interfaces"
+      ],
+      "summary": "A chipless resorbable monofiber delivers programmable stimulation waveforms without a resonant receiving architecture. The abstract reports up to 40% service efficiency, over one month of in vivo cardiac pacing, and targeted transvenous neuromodulation. The architecture offers a benchmark for maintaining wireless function as the implant environment changes.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A2375-2548+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/sciadv.aei1803"
+    },
+    {
+      "id": "10.1038/s41586-026-11340-7",
+      "title": "A cortical basis for perception of internal gut sensations",
+      "journal": "Nature",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11340-7",
+      "authors": [
+        "Omer Rafael",
+        "Stav Shtiglitz",
+        "Juliet Miller",
+        "Yael Prilutski",
+        "Itay Talpir",
+        "Ayal Lavi",
+        "Yoav Livneh"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Biomechanical monitoring",
+        "Neural interfaces"
+      ],
+      "summary": "A mouse behavioral task quantified detection of stimulation to vagal mechanosensory pathways. Insular cortex activity distinguished sensory input from perceptual reports under difficult conditions, offering a framework for asking how measured organ mechanics relate to perception.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41586-026-11340-7"
+    },
+    {
+      "id": "10.1038/s41586-026-11323-8",
+      "title": "The strong but breakable biomechanical design of the avian eggshell",
+      "journal": "Nature",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1038/s41586-026-11323-8",
+      "authors": [
+        "Mary Caswell Stoddard",
+        "Zhifei Deng",
+        "Zian Jia",
+        "David Ocampo",
+        "Thilina N De Silva",
+        "Yang Geng",
+        "Jack Alvarenga",
+        "Dylan Wainwright",
+        "Pavel D Shevchenko",
+        "Francesco De Carlo",
+        "Admir Masic",
+        "Shahrouz Amini",
+        "Emily M Peterman",
+        "James C Weaver",
+        "Ling Li"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 1,
+      "topics": [
+        "Soft materials",
+        "Biomechanics"
+      ],
+      "summary": "Emu eggshell experiments identify a coordinated role for the curved shell, internal protrusions and membrane in redistributing stress. The same structure can resist external loads while facilitating fracture from inside, illustrating direction-dependent response in a curved composite.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0028-0836/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41586-026-11323-8"
+    },
+    {
+      "id": "10.1126/sciadv.aej2582",
+      "title": "Embodied mechanical sensing through self-generated motion in climbing plants",
+      "journal": "Science Advances",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.1126/sciadv.aej2582",
+      "authors": [
+        "Amir Ohad",
+        "Amir Porat",
+        "Yasmine Meroz"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article",
+      "relevance": 3,
+      "topics": [
+        "Robotic tactile perception",
+        "Mechanical sensing"
+      ],
+      "summary": "Force measurements and modeling show that twining shoots use self-generated motion to probe supports. A critical torque predicts attachment in the plant model. The study offers an experimentally tested analogy for using a compliant robot's exploratory motion and mechanical threshold to classify support conditions.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A2375-2548+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/sciadv.aej2582",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.1126/sciadv.aej3404",
+      "title": "Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor",
+      "journal": "Science Advances",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.1126/sciadv.aej3404",
+      "authors": [
+        "Ye Qiu",
+        "Guangqiang Zhang",
+        "Jiajun Zhu",
+        "Zhimu Yi",
+        "Yiai He",
+        "Jie Zhou",
+        "Weilang Hu",
+        "Ziao Shen",
+        "Ye Tian",
+        "Yi Song",
+        "Aiping Liu",
+        "Hanqing Jiang",
+        "Huaping Wu"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article",
+      "relevance": 3,
+      "topics": [
+        "Tactile sensing",
+        "Robotic tactile perception",
+        "Mechanical sensing"
+      ],
+      "summary": "A fingertip-inspired sensor measures normal and tangential forces during sliding. Normal-force signals recover surface structure, and a friction-gradient metric tracks surface energy after accounting for geometric effects. Robot-based coating tests demonstrate separation of geometry and interfacial changes during wear.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43102928/",
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2375-2548/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1126/sciadv.aej3404",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "2611.38256v1",
+      "title": "Magnetic Field Sensing with Actuated Stochastic Magnetic Tunnel Junctions",
+      "journal": "Arxiv - Applied Physics",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.38256v1",
+      "authors": [
+        "Sohum Udani",
+        "Troy Criss",
+        "Andrew Haas",
+        "Daniel Stein",
+        "Andrew D. Kent"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Magnetic sensing",
+        "Microfabrication"
+      ],
+      "summary": "This preprint uses electrically driven stochastic switching in a 50 nm magnetic tunnel junction to estimate magnetic fields from state probabilities. It reports detection across 5–100 Hz and a noise amplitude spectral density of about 9 μT/√Hz at 100 Hz. This quantifies a size–noise trade-off for magnetic readout.",
+      "readingBasis": "Official arXiv API v1 title, full author list, UTC timestamp and abstract; full text not reviewed.",
+      "evidenceSources": [
+        "https://arxiv.org/abs/2611.38256v1"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00"
+    },
+    {
+      "id": "10.64898/2026.11.25.769265",
+      "title": "Programming Continuous, High Framerate, and Long-Duration Data Acquisitions on the Verasonics Ultrasound System",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.64898/2026.11.25.769265",
+      "authors": [
+        "Matthew R. Lowerison",
+        "YiRang Shin",
+        "Yike Wang",
+        "BingZe Lin",
+        "Miguel Bernal",
+        "Bryan Cunitz",
+        "Jacques Battaglia",
+        "Jonathan Poree",
+        "Ronald E. Daigle",
+        "Olivier Couture",
+        "Jean Provost",
+        "Pengfei Song"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Ultrasound",
+        "Signal acquisition"
+      ],
+      "summary": "This preprint documents acquisition failure modes in Verasonics ultrasound sequences and checks for data integrity, timing and throughput during high-frame-rate recording. The protocol is directly applicable to benchmarking long-duration ultrasound experiments.",
+      "readingBasis": "bioRxiv Bioengineering API abstract and Crossref author/date deposit; full text not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/works/10.64898/2026.11.25.769265"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.25.769265",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.1021/acsnano.6c14323",
+      "title": "Magnetically Encoded Dynamic Imaging Contrast Agents for Background-Suppressed Ultrasound-Guided Photoacoustic Imaging",
+      "journal": "ACS Nano",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1021/acsnano.6c14323",
+      "authors": [
+        "Myeongsoo Kim",
+        "Paul S. Pelkowski",
+        "Xinyue Huang",
+        "Zlata Brushevich",
+        "Haya J. Fatmi",
+        "Robert J. Nikolai",
+        "Seoyoon Song",
+        "Rishi Dhanasekaran",
+        "Shivashankar Subramanian",
+        "Melissa Cadena",
+        "Stanislav Y. Emelianov"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Magnetic sensing",
+        "Photoacoustic imaging",
+        "Signal reconstruction"
+      ],
+      "summary": "A magnetic field reversibly assembles magnetite–gold particles into chains and modulates their photoacoustic response by up to about 40%. On/off differential imaging isolated probe-specific signals in vivo. This offers an experimental precedent for separating actively encoded magnetic signals from tissue background using paired acquisitions.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1021/acsnano.6c14323"
+    },
+    {
+      "id": "10.1021/acsnano.6c11172",
+      "title": "Dual Channel Wearable Microneedle Sensors with Hierarchical Catalytic Interfaces for Continuous Uric Acid and Glucose Monitoring in Interstitial Fluids",
+      "journal": "ACS Nano",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1021/acsnano.6c11172",
+      "authors": [
+        "Min Hu",
+        "Guanyu Mu",
+        "Shanting Li",
+        "Chen Xiao",
+        "Hengrui Zhang",
+        "Dan Wang",
+        "Yankun Guo",
+        "Fei Xiao",
+        "Yimin Sun"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Microneedles",
+        "Biochemical monitoring",
+        "Wearables"
+      ],
+      "summary": "Two microneedle electrode channels support continuous uric acid and glucose monitoring in interstitial fluid with a wireless readout. The abstract describes human volunteer measurements during daily activity. The chemical interfaces provide a comparison for stability and cross-interference in combined metabolic measurements.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1021/acsnano.6c11172"
+    },
+    {
+      "id": "10.1002/adma.75877",
+      "title": "Charge‐Trapping Bi‐Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments",
+      "journal": "Advanced Materials",
+      "date": "2026-11-29",
+      "url": "https://doi.org/10.1002/adma.75877",
+      "authors": [
+        "Jin-Kyeom Kim",
+        "Rahul Purbia",
+        "Pengfei Chen",
+        "Fengdan Pan",
+        "Youyi Tai",
+        "Ruoxing Wang",
+        "Eric G Schmuck",
+        "Chang Kyu Jeong",
+        "Xudong Wang"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Implantable electronics",
+        "Energy harvesting",
+        "Vascular biomechanics"
+      ],
+      "summary": "A microporous coating traps triboelectric charges to harvest energy from cyclic deformation in humid environments. A coated titanium tube in an acute swine model produced 15.1 ± 2.2 μC/m² under 80–120 mmHg pressure fluctuations. The experiment benchmarks charge output under physiological loading; it did not power a pacemaker or establish chronic hemocompatibility.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adma.75877"
+    },
+    {
+      "id": "10.1002/adma.75912",
+      "title": "Subsurface Engineering Integrates High‐Fidelity Transparent Tactile Electronics Into a Continuous Cellulosic Architecture",
+      "journal": "Advanced Materials",
+      "date": "2026-11-29",
+      "url": "https://doi.org/10.1002/adma.75912",
+      "authors": [
+        "Yanhuan Yao",
+        "Yuxiang Liu",
+        "Chenhui Liu",
+        "Zhejun Liu",
+        "Sha Luo",
+        "Yu Liao",
+        "Yiqiang Wu",
+        "Yan Qing"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Tactile sensing",
+        "Flexible electronics",
+        "Materials reliability"
+      ],
+      "summary": "A single cellulose scaffold integrates local electromechanical transduction and charge collection. The device retains 91.7% of its signal after 50,000 compression cycles and reports a sensitivity of 0.0237 V/kPa over 0.025–12 kPa. The integrated structure provides a direct comparison for reducing motion and loss at laminated tactile interfaces.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adma.75912"
+    },
+    {
+      "id": "10.1021/acsnano.6c15428",
+      "title": "Wireless Bioresorbable Microneedle System for Spatially Resolved Monitoring and Multimodal Treatment of Diabetic Chronic Wounds",
+      "journal": "ACS Nano",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1021/acsnano.6c15428",
+      "authors": [
+        "Ruochen Yang",
+        "Jiajie Shi",
+        "Bing Xue",
+        "He Wang",
+        "Zihao Shen",
+        "Zhefu Shen",
+        "Wei Zhang",
+        "Kejing Ren",
+        "Weifeng Zhang",
+        "Zijie Yang",
+        "Qi Han",
+        "Qiang Liu",
+        "Peng Li",
+        "Benjamin C K Tee",
+        "Liu Wang",
+        "Changsheng Wu"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Bioresorbable implants",
+        "Sensor arrays",
+        "Microneedles"
+      ],
+      "summary": "A wireless system uses multiple microneedle sites to sense impedance and select stimulation channels in a mouse wound model. The resorbable component is the exposed microneedle interface. A separate healing experiment used drug delivery and fixed stimulation, so it does not quantify the benefit of feedback-controlled stimulation.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1021/acsnano.6c15428"
+    },
+    {
+      "id": "10.1021/acsnano.6c19793",
+      "title": "Wireless Magnetoelectric Patch Promotes Infected Wound Scarless Healing by Macrophage Metaboimmune Reprogramming",
+      "journal": "ACS Nano",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.1021/acsnano.6c19793",
+      "authors": [
+        "Wanli Song",
+        "Shuo Liu",
+        "Ziqi Liu",
+        "Boon Chin Heng",
+        "Genmao Zhang",
+        "Jinchu Liang",
+        "Zhen Liu",
+        "Yaojin Wang",
+        "Xinwen Zhang",
+        "Jia Song",
+        "Xuliang Deng",
+        "Xuehui Zhang"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Magnetoelectric transduction",
+        "Wireless power",
+        "Soft materials"
+      ],
+      "summary": "A hydrogel patch converts external alternating magnetic excitation into a local therapeutic stimulus. The paper reports wound-healing outcomes in animal models, including a minipig comparison with a commercial dressing. The patch provides an experimental comparison for wireless magnetoelectric actuation in a soft tissue interface.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1936-0851/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1021/acsnano.6c19793",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.1002/adma.75831",
+      "title": "A Mesohydrous Metallic Gel for Imperceptible Electrophysiology",
+      "journal": "Advanced Materials",
+      "date": "2026-11-24",
+      "url": "https://doi.org/10.1002/adma.75831",
+      "authors": [
+        "Qiang Gao",
+        "Chuang Hou",
+        "Chen Liang",
+        "Hongyu Wang",
+        "Huimin Gong",
+        "Yijun Liu",
+        "Mingjun Lim",
+        "Xiaofei Liu",
+        "Shuqi Wang",
+        "Lianhui Li",
+        "Ting Zhang",
+        "Naoji Matsuhisa"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Flexible electronics",
+        "Biointerfaces",
+        "Electrophysiology"
+      ],
+      "summary": "An ultrathin silver-nanowire gel supports both ionic and electronic transport and reports conductivity above 10⁶ S/m. The authors show skin electrophysiology recordings and muscle mapping with electrode arrays. The material offers a benchmark for comparing contact conformality, permeability and recording quality.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adma.75831",
+      "backfill": true
+    },
+    {
+      "id": "10.1038/s41467-026-79666-4",
+      "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+      "journal": "Nature Communications",
+      "date": "2026-11-28",
+      "url": "https://www.nature.com/articles/s41467-026-79666-4.pdf",
+      "authors": [
+        "Changchao Zhang",
+        "Qingsong Fan",
+        "Qingqing Dai",
+        "Shuai Guo",
+        "Songlin Zhang",
+        "Bo Li",
+        "Jinxing Chen",
+        "Meng Zou",
+        "Xiang Pi",
+        "Shichao Niu",
+        "Junqiu Zhang",
+        "Chaozong Liu",
+        "Zhiwu Han",
+        "Swee Ching Tan",
+        "Luquan Ren"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 3,
+      "topics": [
+        "Flexible electronics",
+        "Strain sensing",
+        "Soft robotics"
+      ],
+      "summary": "Room-temperature solvent welding reconnects polymer networks at interfaces between soft strain-sensing modules. The modules can be added after fabrication and adapted to three-dimensional layouts, as demonstrated on robotic models. This is a direct manufacturing comparison for extendable, repairable soft sensor arrays.",
+      "readingBasis": "Open publisher metadata and abstract; full text and SI not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s41467-026-79666-4.pdf"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41467-026-79666-4"
+    },
+    {
+      "id": "10.1038/s41467-026-79346-3",
+      "title": "An all-in-one wearable platform offers continuous assessment and early diagnosis of acute kidney injury for outdoor workers",
+      "journal": "Nature Communications",
+      "date": "2026-11-27",
+      "url": "https://www.nature.com/articles/s41467-026-79346-3.pdf",
+      "authors": [
+        "Hoon Yi",
+        "Roxana C. Chicas",
+        "Hyunwoo Seo",
+        "Yixuan Liu",
+        "Seunghyeb Ban",
+        "Hodam Kim",
+        "Tae Woog Kang",
+        "Jimin Lee",
+        "Ka Ram Kim",
+        "Ernesto Ruiz",
+        "Jeff M. Sands",
+        "Chiehyeon Lim",
+        "Li Xiong",
+        "Vicki Hertzberg",
+        "Woon-Hong Yeo"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 2,
+      "topics": [
+        "Wearables",
+        "Longitudinal monitoring",
+        "Multimodal sensing"
+      ],
+      "summary": "A modular patch combines physiological streams with a predictive model for acute kidney injury risk. In 110 outdoor workers, the reported AUC was 0.60. The study provides a field-validation benchmark for combining indirect wearable signals, especially when discrimination is limited.",
+      "readingBasis": "Open publisher metadata and abstract; full text and SI not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s41467-026-79346-3.pdf"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41467-026-79346-3",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.1002/adfm.80074",
+      "title": "A Universal Soft‐Matrix/Rigid‐Skeleton Architecture for Humidity‐Resilient, Fatigue‐Resistant Eutectogels Toward Intelligent Tactile Sensing",
+      "journal": "Advanced Functional Materials",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1002/adfm.80074",
+      "authors": [
+        "Tingzhong Li",
+        "Tongyuan Liu",
+        "Yik Long Tsang",
+        "Qinglu Yu",
+        "Guoxing Sun"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Tactile sensing",
+        "Soft materials",
+        "Materials reliability"
+      ],
+      "summary": "A silica skeleton and prehydrated soft matrix preserve toughness under humid conditions. The abstract reports a gauge factor of 25.79 and about 3.5 MPa tensile strength after 144 hours at 90–95% relative humidity. It provides a benchmark for humidity and fatigue controls in deformable tactile materials.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adfm.80074"
+    },
+    {
+      "id": "10.1002/adfm.79961",
+      "title": "MOD‐Ink‐Enabled Swelling‐Driven Printing of Self‐Embedded Percolative Metal Networks for Soft Bioelectronics",
+      "journal": "Advanced Functional Materials",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1002/adfm.79961",
+      "authors": [
+        "Ye Zhou",
+        "Jinfeng Huang",
+        "Jinyan Wang",
+        "Shanshan Zhu",
+        "Caroline E. Knapp",
+        "Yongdong Jin",
+        "Guanglin Li"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Flexible electronics",
+        "Microfabrication",
+        "Electrophysiology"
+      ],
+      "summary": "Swelling-driven printing forms an embedded percolating silver network in a soft polymer. The authors report conductivity around 3.5 × 10⁵ S/m and demonstrate printed capacitive bioelectrode arrays thinner than 250 μm for electromyography. It provides a process comparison for compliant embedded interconnects.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adfm.79961"
+    },
+    {
+      "id": "10.1002/adfm.80063",
+      "title": "Second‐Interface‐Sensitized Mechanoluminescent Photonic Skin for Low‐Threshold Self‐Powered Fiber‐Array Tactile Sensing",
+      "journal": "Advanced Functional Materials",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1002/adfm.80063",
+      "authors": [
+        "Yuexi Lu",
+        "Yao Xiao",
+        "Sheng Wu",
+        "Haojun Liu",
+        "Sijie Su",
+        "Shengbin Xu",
+        "Jinjian Yu",
+        "Enhai Song",
+        "Puxian Xiong",
+        "Jiulin Gan"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Tactile sensing",
+        "Sensor arrays",
+        "Optical sensing"
+      ],
+      "summary": "A secondary interface lowers the optical trigger threshold for mechanoluminescence from 61.1 to 0.17 kPa in the reported interface comparison. A 1,027-fiber array and per-channel calibration support tactile maps at 0.8 mm resolution. This provides a concrete throughput and calibration comparison for scaling spatial tactile readout.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adfm.80063"
+    },
+    {
+      "id": "10.1002/adfm.80000",
+      "title": "Light‐Driven Hydrogel Actuator With Non‐Reciprocal Self‐Sustained Wave Oscillation for Soft Robotic Locomotion",
+      "journal": "Advanced Functional Materials",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1002/adfm.80000",
+      "authors": [
+        "Xiaoxia Li",
+        "Lin Li",
+        "Hui Zhang",
+        "Yuchen Sun",
+        "Longfei Chang",
+        "Chenchu Zhang",
+        "Ying Hu"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Soft robotics",
+        "Soft actuators"
+      ],
+      "summary": "A gradient hydrogel produces a traveling deformation under steady illumination through optomechanical feedback. A soft aquatic robot demonstrates movement in both directions. The single-input actuation is a concrete comparison for moving soft devices without independently addressing each segment.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/1616-301X/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adfm.80000"
+    },
+    {
+      "id": "10.1002/adhm.72018",
+      "title": "Engineering a Fully Integrated Modular Polymeric Microneedle Architecture for Wearable Biomarker Monitoring",
+      "journal": "Advanced Healthcare Materials",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1002/adhm.72018",
+      "authors": [
+        "Wildan Hanif",
+        "Yuming Jin",
+        "Erol Hasan",
+        "Muhammad Ihsan Maulana",
+        "Yurii Tsyban",
+        "Somayah S Qutub",
+        "Xiaole Li",
+        "Saptami Suresh Shetty",
+        "Khaled Mutabagani",
+        "Gilles Lubineau",
+        "Khaled N Salama",
+        "Dana Alsulaiman"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 2,
+      "topics": [
+        "Microneedles",
+        "Biochemical monitoring",
+        "Modular sensors"
+      ],
+      "summary": "A porous polymer microneedle, hydrogel transport interface and exchangeable electrochemical transducer divide extraction, transport and detection. The study reports in vitro lactate measurements and operation on ex vivo human skin. It is a direct comparison for modular chemical transduction architectures.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/2192-2640/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2192-2640/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/2192-2640/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adhm.72018"
+    },
+    {
+      "id": "10.1002/adma.75852",
+      "title": "Implantable Power Technologies for Bioelectronic Medicine",
+      "journal": "Advanced Materials",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1002/adma.75852",
+      "authors": [
+        "Chao Yang",
+        "Qiang Xu",
+        "Jiahong Liang",
+        "Tao Ying",
+        "Nan‐Nan Deng",
+        "Paul K. Chu",
+        "Xiaoqin Zeng"
+      ],
+      "authorsComplete": true,
+      "type": "Journal content (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Implantable electronics",
+        "Wireless power",
+        "Energy harvesting"
+      ],
+      "summary": "This Review compares energy storage, biofluid-activated and harvested energy, and external wireless transfer against the demands of implant monitoring, stimulation and treatment. It gives practical comparison axes beyond energy density, including pulse delivery, charging burden and time-dependent tissue interfaces.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-online-pub-date%3A2026-11-06%2Cuntil-online-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://api.crossref.org/journals/0935-9648/works?filter=from-created-date%3A2026-11-06%2Cuntil-created-date%3A2026-12-04&rows=1000&cursor=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1002/adma.75852"
+    },
+    {
+      "id": "10.64898/2026.11.25.769243",
+      "title": "Detection of Alzheimer's Disease-Associated Proteins in Human Dermal Interstitial Fluid",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.64898/2026.11.25.769243",
+      "authors": [
+        "Jihyun (Luna) Hwang",
+        "Bruce Schaar",
+        "Thomas W. Redvanly",
+        "Skylar Weiss",
+        "Phyllis A. Tameilau",
+        "Abel Bermudez",
+        "Fernando J. Garcia-Marqués",
+        "Alexandra N. Trelle",
+        "Tran T. Nguyen",
+        "Dan Ilyn",
+        "Elliot Brna",
+        "Maria T. Dulay",
+        "Kathleen L. Poston",
+        "Holden T. Maecker",
+        "Sharon J. Pitteri",
+        "Elizabeth C. Mormino",
+        "Joseph M. DeSimone"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Biochemical monitoring",
+        "Microneedles",
+        "Biofluids"
+      ],
+      "summary": "The preprint identifies neurodegeneration-associated proteins including pTau217 and NfL in human dermal interstitial fluid. The small study did not establish diagnostic accuracy or the relationship of dermal concentrations to central pathology. It helps select candidate analytes for minimally invasive biochemical sensors.",
+      "readingBasis": "bioRxiv Bioengineering API abstract and Crossref author/date deposit; full text not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/works/10.64898/2026.11.25.769243"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.25.769243"
+    },
+    {
+      "id": "10.64898/2026.11.30.770351",
+      "title": "Development of a Novel Ultra Rapid Anticlog (UltRA) Mixer for Low-Shear Passive Mixing of High-Viscosity Fluids and Protein Functionalization of Magnetic Microbeads",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.11.30.770351",
+      "authors": [
+        "Yaneth Larios",
+        "Jacob Waitkus",
+        "Negin Bahadori",
+        "FNU Yuqing",
+        "Martin Trebbin",
+        "Ramakrishna Vasireddi",
+        "Sankar Narayanasamy",
+        "Ke Du"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Microfluidics",
+        "Magnetic materials",
+        "Biochemical monitoring"
+      ],
+      "summary": "A passive microfluidic mixer uses repeated baffles to stretch and fold the liquid interface. The authors report a residence time near 0.3 s under their best-tested condition and stronger capture in a magnetic microbead assay than with pipetting. The device provides a benchmark for handling high-viscosity fluids and magnetic beads at low shear.",
+      "readingBasis": "bioRxiv Bioengineering API abstract and Crossref author/date deposit; full text not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/works/10.64898/2026.11.30.770351"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.30.770351"
+    },
+    {
+      "id": "10.64898/2026.11.30.770302",
+      "title": "ECG-guided reconstruction of cardiac optical signals with optical calibration",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.11.30.770302",
+      "authors": [
+        "Devadasan, M.",
+        "Xiao, J.",
+        "Tata, P.",
+        "Ko, H.",
+        "Cao, H.",
+        "Lee, J."
+      ],
+      "authorsComplete": false,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Cardiovascular monitoring",
+        "Signal reconstruction"
+      ],
+      "summary": "The preprint pairs ECG timing with two optical calibration beats per recording to reconstruct ventricular optical signals in a public guinea pig dataset. The reported activation-time error was within 3 ms for the 33 test beats. The paired-calibration design provides a comparator for combining sparse reference imaging and continuous sensing.",
+      "readingBasis": "Official bioRxiv Bioengineering v1 API abstract, date and publisher-supplied author initials; full text not reviewed.",
+      "evidenceSources": [
+        "https://doi.org/10.64898/2026.11.30.770302"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.30.770302"
+    },
+    {
+      "id": "10.64898/2026.12.01.770424",
+      "title": "Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In-Vivo Echo-Doppler Data",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.64898/2026.12.01.770424",
+      "authors": [
+        "Orera, J.",
+        "Estevez, Y.",
+        "Alastruey, J.",
+        "Calvo, E.",
+        "Prieto, A.",
+        "Murillo, J."
+      ],
+      "authorsComplete": false,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 3,
+      "topics": [
+        "Hemodynamics",
+        "Ultrasound",
+        "Signal reconstruction"
+      ],
+      "summary": "A conservation-constrained model reconstructs vessel cross-sectional waveforms from velocity and sparse area measurements. In carotid Doppler data, the mean error relative to B-mode segmentation was 2.3% across 13 sections. This provides a direct reference for translating sparse vascular measurements into geometry, although B-mode segmentation is a comparator rather than ground truth.",
+      "readingBasis": "Official bioRxiv Bioengineering v1 API abstract, date and publisher-supplied author initials; full text not reviewed.",
+      "evidenceSources": [
+        "https://doi.org/10.64898/2026.12.01.770424"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.12.01.770424"
+    },
+    {
+      "id": "10.64898/2026.11.25.767888",
+      "title": "ChondroMap: A Spatially Resolved Framework for Quantifying the Mechanical Exposure Between Cartilage and Bone Surfaces in Knee Osteoarthritis",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.64898/2026.11.25.767888",
+      "authors": [
+        "Ziang Jiang",
+        "Tingyuan Wang",
+        "Tongxi Hu",
+        "Lemeng Dai",
+        "Stephan Reichenbach",
+        "Harald Bonel",
+        "Tristan Maerz",
+        "William R. Taylor",
+        "Qiang Zhang"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Biomechanics",
+        "Clinical assessment",
+        "Signal reconstruction"
+      ],
+      "summary": "ChondroMap combines segmented MRI and tracked biplanar motion to estimate cumulative patterns of cartilage and bone contact during gait. The initial demonstration covered three participants with different knee osteoarthritis severities. It supplies a geometry-aware reference for mapping where mechanical load is concentrated.",
+      "readingBasis": "bioRxiv Bioengineering API abstract and Crossref author/date deposit; full text not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/works/10.64898/2026.11.25.767888"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.25.767888",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.64898/2026.11.20.767636",
+      "title": "Evaluation of an Instrumented Helmet for Measurement of Orthosis-Head Interface Forces in Pediatric Craniosynostosis",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-11-25",
+      "url": "https://doi.org/10.64898/2026.11.20.767636",
+      "authors": [
+        "Ahmet Arif Colakoglu",
+        "Yunus Samiepour",
+        "Ce Liang",
+        "Anastasiia Maliuk",
+        "Damith Chathuranga",
+        "Hans Delye",
+        "Mehran Moazen",
+        "Peter Culmer",
+        "Ali Alazmani"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 3,
+      "topics": [
+        "Magnetic sensing",
+        "Tactile sensing",
+        "Biomechanics"
+      ],
+      "summary": "A pediatric orthosis integrates 12 soft magnetic tactile sensors to monitor contact forces in CT-derived expandable head phantoms. Repeated fitting reproduced the main loading distribution, with peak reported mean forces concentrated in occipital and spheno-temporal regions. The phantom-based validation is a direct precedent for distributed magnetic force mapping at a constrained anatomical interface.",
+      "readingBasis": "bioRxiv Bioengineering API abstract and Crossref author/date deposit; full text not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/works/10.64898/2026.11.20.767636"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.20.767636",
+      "backfill": true
+    },
+    {
+      "id": "10.64898/2026.11.26.769519",
+      "title": "A Pilot Study: Light-Based Estimation of Dim-Light Melatonin Onset Using a Wrist-Worn Illuminance Sensor",
+      "journal": "bioRxiv - Bioengineering",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.64898/2026.11.26.769519",
+      "authors": [
+        "Shimura, A.",
+        "Hayashi, K.",
+        "Imaizumi, Y.",
+        "Tanimoto, J."
+      ],
+      "authorsComplete": false,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Circadian monitoring",
+        "Wearables",
+        "Longitudinal monitoring"
+      ],
+      "summary": "Thirteen adults wore wrist illuminance sensors before reference melatonin sampling. Light timing tracked the individualized melatonin threshold with a nested cross-validation error of 63 minutes, while the fixed concentration threshold showed weak association. The contrast illustrates how reference definitions and threshold tuning affect the validation of wearable circadian proxies.",
+      "readingBasis": "Official bioRxiv Bioengineering v1 API abstract, date and publisher-supplied author initials; full text not reviewed.",
+      "evidenceSources": [
+        "https://doi.org/10.64898/2026.11.26.769519"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.64898/2026.11.26.769519"
+    },
+    {
+      "id": "2612.02899v1",
+      "title": "Differentiable coercivity for microstructure optimization and the bifurcations of magnetic textures",
+      "journal": "Arxiv - Applied Physics",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02899v1",
+      "authors": [
+        "Yu Miyazaki"
+      ],
+      "authorsComplete": true,
+      "type": "Preprint (not peer reviewed)",
+      "relevance": 2,
+      "topics": [
+        "Magnetic materials",
+        "Magnetomechanics",
+        "Modeling"
+      ],
+      "summary": "A derivative-based micromagnetic method maps which local material parameters limit coercivity near irreversible reversal. In a model Nd–Fe–B polycrystal it improves design under a fixed anisotropy budget. The preprint provides a computational baseline for identifying the microstructural factors that limit permanent magnets.",
+      "readingBasis": "Official arXiv API v1 title, full author list, UTC timestamp and abstract; full text not reviewed.",
+      "evidenceSources": [
+        "https://arxiv.org/abs/2612.02899v1"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00"
+    },
+    {
+      "id": "10.1109/tbme.2026.3663012",
+      "title": "Continuous Monitoring of Carotid Artery Flow Volume Using a Wearable T-Shaped Ultrasound Patch",
+      "journal": "IEEE Transactions on Biomedical Engineering",
+      "date": null,
+      "url": "https://doi.org/10.1109/tbme.2026.3663012",
+      "authors": [
+        "Fankai Kong",
+        "Hu Tang",
+        "Peng Liu",
+        "Rongfei Ruan",
+        "Kaiqiang Lou",
+        "Mengjun Liu",
+        "Siping Chen",
+        "Jue Peng"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Ultrasound",
+        "Hemodynamics",
+        "Wearables"
+      ],
+      "summary": "A 1.3-mm T-shaped wearable ultrasound patch acquires both carotid views in the same cardiac cycle. B-mode area and Doppler velocity give a volume-flow estimate, with up to 6.3% deviation in phantom tests and reported agreement with a commercial scanner in human carotid imaging. The patch is a direct reference for validating wearable deep vascular readout against an independent modality.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0018-9294/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A0018-9294+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1109/tbme.2026.3663012",
+      "dateLabel": "Publication date unverified"
+    },
+    {
+      "id": "10.1109/tbme.2026.3663125",
+      "title": "Electromagnetic Actuated Single-Element Ultrasonic Imaging for Minimally Invasive Spine Surgery",
+      "journal": "IEEE Transactions on Biomedical Engineering",
+      "date": null,
+      "url": "https://doi.org/10.1109/tbme.2026.3663125",
+      "authors": [
+        "Xuan Xiao",
+        "Xinben Hu",
+        "Xinyi Huang",
+        "Xinyue Zhao",
+        "Keji Yang",
+        "Yongjian Zhu",
+        "Haoran Jin"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Ultrasound",
+        "Magnetic actuation",
+        "Endoscopy"
+      ],
+      "summary": "An electromagnetically actuated single-element ultrasound probe sweeps across an endoscopic imaging field at resonance. The 9 mm and 14 mm prototypes cover about 60° and over 70°, respectively. The image-based correction for nonlinear scan motion provides a direct comparison for compact magnetically driven imaging devices.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0018-9294/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A0018-9294+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1109/tbme.2026.3663125",
+      "dateLabel": "Publication date unverified"
+    },
+    {
+      "id": "10.1109/tbme.2026.3668134",
+      "title": "Tunable Magnetically Actuated Retraction Device for Improved Control During Endoscopic Tissue Manipulation",
+      "journal": "IEEE Transactions on Biomedical Engineering",
+      "date": null,
+      "url": "https://doi.org/10.1109/tbme.2026.3668134",
+      "authors": [
+        "Haley Mayer",
+        "Eran Shlomovitz",
+        "James Drake",
+        "Thomas Looi",
+        "Eric Diller"
+      ],
+      "authorsComplete": true,
+      "type": "Research Article (publisher section unverified)",
+      "relevance": 3,
+      "topics": [
+        "Magnetic actuation",
+        "Soft robotics",
+        "Endoscopy"
+      ],
+      "summary": "An externally rotated magnet drives a 3.25 mm-wide endoscopic traction device. At a 55 mm separation the authors report a peak retraction force of 7.98 N and demonstrate use in ex vivo porcine stomach. It quantifies force and displacement for a wireless magnetic tool that works independently of the endoscope.",
+      "readingBasis": "Deposited abstract or substantive description from Crossref or Europe PMC; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://api.crossref.org/journals/0018-9294/works?filter=from-pub-date%3A2026-11-06%2Cuntil-pub-date%3A2026-12-04&rows=1000&cursor=%2A",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ISSN%3A0018-9294+AND+FIRST_PDATE%3A%5B2026-11-06+TO+2026-12-04%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1109/tbme.2026.3668134",
+      "dateLabel": "Publication date unverified"
+    },
+    {
+      "id": "10.1038/s42256-026-01320-x",
+      "title": "Exploring nonlinear body oscillations for natural quadruped gaits",
+      "journal": "Nature Machine Intelligence",
+      "date": "2026-11-27",
+      "url": "https://www.nature.com/articles/s42256-026-01320-x",
+      "authors": [
+        "Annika Schmidt",
+        "Davide Calzolari",
+        "Arne Sachtler",
+        "Florian Christoph Loeffl",
+        "Daniel Seidel",
+        "Milan Hermann",
+        "Robert Burger",
+        "Thomas Gumpert",
+        "Antonin Raffin",
+        "Tristan Ehlert",
+        "Maximilian Pries",
+        "David Wandinger",
+        "Florian Schmidt",
+        "Manuel Keppler",
+        "Jinoh Lee",
+        "Alin Albu-Schäffer"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 3,
+      "topics": [
+        "Soft robotics",
+        "Biomechanics"
+      ],
+      "summary": "The study uses nonlinear vibration modes of a compliant quadruped to create multiple gaits that exploit its body mechanics. It provides a way to design a mechanically natural motion baseline before adding tactile feedback.",
+      "readingBasis": "Publisher abstract and bibliographic metadata; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s42256-026-01320-x"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s42256-026-01320-x",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    },
+    {
+      "id": "10.1038/s41592-026-03311-7",
+      "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting",
+      "journal": "Nature Methods",
+      "date": "2026-12-01",
+      "url": "https://www.nature.com/articles/s41592-026-03311-7",
+      "authors": [
+        "Sai Koukuntla",
+        "Tate DeWeese",
+        "Alexandra Cheng",
+        "Robyn Mildren",
+        "Aamna Lawrence",
+        "Austin R. Graves",
+        "Kathleen E. Cullen",
+        "Jennifer Colonell",
+        "Timothy D. Harris",
+        "Adam S. Charles"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 2,
+      "topics": [
+        "Signal reconstruction",
+        "Neural interfaces"
+      ],
+      "summary": "SLAy identifies and merges clusters that a spike-sorting algorithm incorrectly splits into separate units, modeling checks used by human curators. This provides a quality-control strategy for dense electrophysiology arrays.",
+      "readingBasis": "Publisher abstract and bibliographic metadata; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s41592-026-03311-7"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s41592-026-03311-7"
+    },
+    {
+      "id": "10.1038/s44460-026-00159-4",
+      "title": "Transport-defined encoding enables drift-resilient chemical sensing with homogeneous sensor arrays",
+      "journal": "Nature Sensors",
+      "date": "2026-12-02",
+      "url": "https://www.nature.com/articles/s44460-026-00159-4",
+      "authors": [
+        "Yongheng Zhang",
+        "Wan Li",
+        "Jiayue Liu",
+        "Yitong Wang",
+        "Bingxue Cao",
+        "Yabin Liu",
+        "Xinyi Zhang",
+        "Xuyin Ding",
+        "Xia Gong",
+        "Tan-Phat Huynh",
+        "Lubna Aziz",
+        "Shu He",
+        "Zixia Wang",
+        "Junjie Wen",
+        "Youbin Zheng",
+        "Tao Wang",
+        "Fuzhen Xuan",
+        "Jing Tang",
+        "Aili Zhang",
+        "Yuegang Yang",
+        "Guoyue Shi",
+        "Hossam Haick",
+        "Min Zhang"
+      ],
+      "authorsComplete": true,
+      "type": "Article",
+      "relevance": 3,
+      "topics": [
+        "Sensor arrays",
+        "Signal reconstruction",
+        "Biochemical monitoring"
+      ],
+      "summary": "A programmable microfluidic gas path encodes analyte-dependent transport dynamics before a homogeneous sensor array measures the signal. The response patterns separate and quantify odours in the authors' demonstration. Encoding information in transport rather than adding detector chemistries is a useful comparison for compact sensor arrays.",
+      "readingBasis": "Publisher abstract and bibliographic metadata; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s44460-026-00159-4"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s44460-026-00159-4"
+    },
+    {
+      "id": "10.1038/s44287-026-00354-y",
+      "title": "Transparent ultrasound transducers for bioimaging and beyond",
+      "journal": "Nature Reviews Electrical Engineering",
+      "date": "2026-11-27",
+      "url": "https://www.nature.com/articles/s44287-026-00354-y",
+      "authors": [
+        "Jaewoo Kim",
+        "Seonghee Cho",
+        "Jeongwoo Park",
+        "Woohyun Jin",
+        "Mingyu Ha",
+        "Donggyu Kim",
+        "Peeyush Malik",
+        "Hyung Ham Kim",
+        "Qifa Zhou",
+        "Lihong V. Wang",
+        "Chulhong Kim"
+      ],
+      "authorsComplete": true,
+      "type": "Review Article",
+      "relevance": 2,
+      "topics": [
+        "Ultrasound",
+        "Bioimaging",
+        "Wearables"
+      ],
+      "summary": "This Review surveys transparent ultrasound transducer architectures that share a physical aperture with optical imaging. It compares material trade-offs and proposes comparable reporting practices across microscopy and wearable applications.",
+      "readingBasis": "Publisher abstract and bibliographic metadata; full text and supplementary information not reviewed.",
+      "evidenceSources": [
+        "https://www.nature.com/articles/s44287-026-00354-y"
+      ],
+      "firstSeenAt": "2026-12-03T19:50:48.709189+00:00",
+      "doi": "10.1038/s44287-026-00354-y",
+      "dateLabel": "Online/posted date verified; cutoff time unverified"
+    }
+  ],
+  "coverage": [
+    {
+      "journal": "Science",
+      "status": "partial",
+      "detail": "Publisher current and early article lists could not be verified. Deposited abstracts supported article review. Individual Editor’s summary signatures remain unknown.",
+      "readCount": 169,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 46,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 2,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 16,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 167,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 158,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 119,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 169
+    },
+    {
+      "journal": "Cell",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 51,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 26,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 4,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 51,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 51
+    },
+    {
+      "journal": "Nature",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 384,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 2,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 383,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 383,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 384,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 294,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 384
+    },
+    {
+      "journal": "Science Robotics",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 13,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 13
+    },
+    {
+      "journal": "Science Translational Medicine",
+      "status": "partial",
+      "detail": "Official lists were unavailable; verified deposited abstracts support partial coverage.",
+      "readCount": 28,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 28,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 28,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 28,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 28
+    },
+    {
+      "journal": "Nature Biomedical Engineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 11,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 11
+    },
+    {
+      "journal": "Nature Biotechnology",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 33,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 33,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 33,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 33
+    },
+    {
+      "journal": "Nature Cardiovascular Research",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 25,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "The read operation timed out"
+        }
+      ],
+      "recordsRecovered": 25
+    },
+    {
+      "journal": "Nature Electronics",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 10,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 10
+    },
+    {
+      "journal": "Nature Mechanical Engineering",
+      "status": "unavailable",
+      "detail": "No validated catalogue or metadata records were available in this pass. Publication volume is unverified.",
+      "readCount": null,
+      "readCountIsLowerBound": false,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "error",
+          "detail": "HTTP Error 404: Not Found"
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "error",
+          "detail": "HTTP Error 404: Not Found"
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "error",
+          "detail": "HTTP Error 404: Not Found"
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 0
+    },
+    {
+      "journal": "Nature Machine Intelligence",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 16,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 16,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 16,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 16,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 16
+    },
+    {
+      "journal": "Nature Materials",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 42,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 17,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 23,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 25,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 39,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 42
+    },
+    {
+      "journal": "Nature Medicine",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 45,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 45,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 41,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 45,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 38,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 45
+    },
+    {
+      "journal": "Nature Methods",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 37,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 37,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 37,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 37,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 37,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 37
+    },
+    {
+      "journal": "Nature Nanotechnology",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 17,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 17,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 16,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 17,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "recordsRecovered": 17
+    },
+    {
+      "journal": "Nature Neuroscience",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 29,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 5,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 24,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 24,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 24,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 27,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 29
+    },
+    {
+      "journal": "Nature Photonics",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 15,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 15,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 15,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 15,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "recordsRecovered": 15
+    },
+    {
+      "journal": "Nature Sensors",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 10,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "recordsRecovered": 10
+    },
+    {
+      "journal": "Nature Reviews Bioengineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 7,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 6,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 6,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 7,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "recordsRecovered": 7
+    },
+    {
+      "journal": "Nature Reviews Electrical Engineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 4,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 4,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 4,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 4,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 4
+    },
+    {
+      "journal": "Nature Reviews Materials",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 11,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 11
+    },
+    {
+      "journal": "Science Advances",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 374,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 39,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 3,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 373,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 334,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 337,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 376
+    },
+    {
+      "journal": "Nature Communications",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 666,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 3,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 666,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 666,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 666,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 183,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 666
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 362,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 1,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 361,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 361,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 361,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 352,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 362
+    },
+    {
+      "journal": "Matter",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 40,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 39,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 26,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 23,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 40
+    },
+    {
+      "journal": "Neuron",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 28,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 8,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 4,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 28,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 20,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 28
+    },
+    {
+      "journal": "Nature Protocols",
+      "status": "partial",
+      "detail": "The live sheet’s misdirected hyperlink was corrected for retrieval. The correct publisher list was checked where accessible.",
+      "readCount": 13,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 13
+    },
+    {
+      "journal": "Advanced Materials",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 333,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 6,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 4,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 311,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 293,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 333,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 283,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 333
+    },
+    {
+      "journal": "ACS Nano",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 224,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 2,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 4,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 219,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 219,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 222,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 123,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 224
+    },
+    {
+      "journal": "Nano Letters",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 170,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 1,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 164,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 164,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 169,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 98,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 170
+    },
+    {
+      "journal": "Device",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 13,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 13,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 13,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 13
+    },
+    {
+      "journal": "Biosensors and Bioelectronics",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 161,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 100,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 99,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 66,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 60,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 161
+    },
+    {
+      "journal": "Microsystems & Nanoengineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 5,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 5
+    },
+    {
+      "journal": "npj Digital Medicine",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 67,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 67,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 67,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 67,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 12,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 67
+    },
+    {
+      "journal": "npj Flexible Electronics",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 5,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 5,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 5
+    },
+    {
+      "journal": "Advanced Functional Materials",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 576,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 7,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 4,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 558,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 523,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 576,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 576
+    },
+    {
+      "journal": "Advanced Healthcare Materials",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 130,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 4,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 123,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 107,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 130,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 105,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 130
+    },
+    {
+      "journal": "Sensors and Actuators A: Physical",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 437,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 437,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 340,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 116,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "error",
+          "detail": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+        }
+      ],
+      "recordsRecovered": 437
+    },
+    {
+      "journal": "Sensors and Actuators B: Chemical",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 420,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 419,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 294,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 137,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 1,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 420
+    },
+    {
+      "journal": "IEEE Transactions on Biomedical Engineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 52,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 34,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 3,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 27,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 31,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 39,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 52
+    },
+    {
+      "journal": "Journal of Microelectromechanical Systems",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 10,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 10,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 10,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 10
+    },
+    {
+      "journal": "Journal of Micromechanics and Microengineering",
+      "status": "partial",
+      "detail": "Official lists and public metadata were checked where accessible. Article and publisher coverage is partial; counts are unique records inspected, not publication totals.",
+      "readCount": 19,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 0,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 19,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 7,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 11,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 19
+    },
+    {
+      "journal": "Arxiv - Applied Physics",
+      "status": "partial",
+      "detail": "The official arXiv Applied Physics API returned 57 results, with 57 timestamps inside the UTC cutoff. No further result page was required for this query. This is API-indexed coverage.",
+      "readCount": 57,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 2
+    },
+    {
+      "journal": "bioRxiv - Bioengineering",
+      "status": "partial",
+      "detail": "The category-filtered API returned 65 version records across three pages, including revisions. Counts are unique DOI records; original posted dates were checked where needed for delivery.",
+      "readCount": 65,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 11,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 8
+    },
+    {
+      "journal": "Research Square - Nature Portfolio",
+      "status": "partial",
+      "detail": "Visible Nature Portfolio filter verified on all 80 cards across eight pages (through 25 November); one detail page checked. The displayed 6,012 is the catalogue total. Portfolio designation does not imply acceptance or peer review.",
+      "readCount": 80,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Deduplicated title/identifier metadata inspected, including backfills and revisions. Counts are not full-text reads or publication totals.",
+      "selectedCount": 1,
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "posted",
+          "status": "ok",
+          "records": 12490,
+          "pagination_exhausted": true
+        }
+      ],
+      "platformRecordsRecovered": 12490
+    }
+  ]
+}
