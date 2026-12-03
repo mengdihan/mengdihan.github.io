@@ -21,3 +21,11 @@ html{background:#fff}body.lab-modern-archive{margin:0;background:#fff;color:#252
 .hmd-archive.microrobot-citation{max-width:none;margin:0;padding:0}
 .microrobot-citation .paper-title a{color:inherit}
 .hmd-archive.microrobot-citation .paper-note{text-align:left;margin:10px 0 0}
+
+/* News links start in body color so every hover/focus accent is visible. */
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a,
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a *{color:var(--hmd-text)!important}
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a:is(:hover,:focus-visible),
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a:is(:hover,:focus-visible) *{color:var(--hmd-gold)!important}
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a:is([data-link-kind="article"],[href*="doi.org/"],[href*="/doi/"],[href*="nature.com/articles/"],[href*="sciencedirect.com/science/article/"],[href*="pubs.rsc.org/en/content/article"],[href*="link.springer.com/article/"],[href*="oaepublish.com/articles/"]):is(:hover,:focus-visible),
+:root body.lab-modern-archive #s-content.hmd-archive[data-kind="news"] .news-row p a:is([data-link-kind="article"],[href*="doi.org/"],[href*="/doi/"],[href*="nature.com/articles/"],[href*="sciencedirect.com/science/article/"],[href*="pubs.rsc.org/en/content/article"],[href*="link.springer.com/article/"],[href*="oaepublish.com/articles/"]):is(:hover,:focus-visible) *{color:var(--hmd-blue)!important}
