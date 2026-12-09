@@ -421,6 +421,15 @@
     "previous_file": "assets/c0907ec571352a58472b.jpg"
   },
   {
+    "file": "images/publications/covers/nature-reviews-electrical-engineering-2026-11.jpg",
+    "category": "publications/covers",
+    "description": "Nature Reviews Electrical Engineering, November 2026",
+    "pages": [
+      "/publications/covers/"
+    ],
+    "previous_file": "https://media.springernature.com/full/springer-static/cover-hires/journal/44287/3/11"
+  },
+  {
     "file": "images/people/current/group-party.jpg",
     "category": "people/current",
     "description": "Group party",
