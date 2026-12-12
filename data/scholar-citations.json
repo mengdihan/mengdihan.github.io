@@ -1422,6 +1422,17 @@
       "source": "Google Scholar profile and exact-title search; publisher URL matches",
       "verification_status": "matched_without_displayed_citation_count",
       "checked_on": "2026-12-12"
+    },
+    "3dmicrofluidicnetworksformedbymechanicallyguidedcompressivebucklingforlargescaleperfusedtissueculture": {
+      "title": "3D microfluidic networks formed by mechanically guided compressive buckling for large-scale perfused tissue culture",
+      "year": 2026,
+      "count": null,
+      "estimated": false,
+      "cited_by": null,
+      "scholar_article": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rjC8MUQAAAAJ&citation_for_view=rjC8MUQAAAAJ:F1b5ZUV5XREC",
+      "source": "Google Scholar profile article details; matched the Wiley publisher DOI",
+      "verification_status": "matched_without_verified_citation_count",
+      "checked_on": "2026-12-12"
     }
   },
   "profile_metrics": {
@@ -1445,12 +1456,11 @@
       104,
       124,
       125,
+      128,
       129,
       130
     ],
-    "website_not_found": [
-      128
-    ],
+    "website_not_found": [],
     "full_website_citation_counts_available": false
   },
   "pending_checks": [
@@ -1474,9 +1484,9 @@
     },
     {
       "paper_number": 128,
-      "title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large-Scale Perfused Tissue Culture",
+      "title": "3D microfluidic networks formed by mechanically guided compressive buckling for large-scale perfused tissue culture",
       "last_attempt_on": "2026-12-12",
-      "status": "No matching entry in the complete public Google Scholar profile."
+      "status": "Matched to the Google Scholar profile; no citation count verified."
     },
     {
       "paper_number": 129,
