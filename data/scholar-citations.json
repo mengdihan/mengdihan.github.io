@@ -1425,10 +1425,10 @@
     }
   },
   "profile_metrics": {
-    "total_citations": 15798,
+    "total_citations": 16143,
     "h_index": 64,
-    "i10_index": 120,
-    "checked_on": "2026-10-30",
+    "i10_index": 121,
+    "checked_on": "2026-12-12",
     "source_url": "https://scholar.google.com/citations?user=rjC8MUQAAAAJ&hl=en"
   },
   "partial_refresh": {
@@ -1439,16 +1439,18 @@
     "profile_rows": 150,
     "matched_without_displayed_count": 6,
     "unverified_records": 0,
-    "website_papers": 129,
+    "website_papers": 130,
     "website_numeric_counts_verified": 124,
     "website_without_displayed_count": [
       104,
       124,
       125,
-      128,
-      129
+      129,
+      130
     ],
-    "website_not_found": [],
+    "website_not_found": [
+      128
+    ],
     "full_website_citation_counts_available": false
   },
   "pending_checks": [
@@ -1472,12 +1474,18 @@
     },
     {
       "paper_number": 128,
+      "title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large-Scale Perfused Tissue Culture",
+      "last_attempt_on": "2026-12-12",
+      "status": "No matching entry in the complete public Google Scholar profile."
+    },
+    {
+      "paper_number": 129,
       "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
       "last_attempt_on": "2026-12-12",
       "status": "Matched in Google Scholar; no citation count displayed"
     },
     {
-      "paper_number": 129,
+      "paper_number": 130,
       "title": "35 challenges in materials science being tackled by PIs under 35(ish) in 2026",
       "last_attempt_on": "2026-12-12",
       "status": "Matched in Google Scholar; no citation count displayed"

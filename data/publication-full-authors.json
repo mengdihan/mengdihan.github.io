@@ -1690,11 +1690,37 @@
       }
     },
     "128": {
+      "title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large-Scale Perfused Tissue Culture",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202512229",
+      "authors": "Hongyun Zhang¹, Xu Cheng¹, Zhiruo Yuan¹, Xingting Han¹, Zhangming Shen, Siyuan Li, Yanghuan Zheng, Shuzheng Gu, Xiaoqiang Bai, Mengdi Han, Dan Zhang, Xiumei Wang, Yihui Zhang*, Longwei Lv*, Yongsheng Zhou, Luning Wang, Shenglian Yao*",
+      "evidence": {
+        "id": 128,
+        "title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large-Scale Perfused Tissue Culture",
+        "publisher_title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large‐Scale Perfused Tissue Culture",
+        "authors": "Hongyun Zhang, Xu Cheng, Zhiruo Yuan, Xingting Han, Zhangming Shen, Siyuan Li, Yanghuan Zheng, Shuzheng Gu, Xiaoqiang Bai, Mengdi Han, Dan Zhang, Xiumei Wang, Yihui Zhang, Longwei Lv, Yongsheng Zhou, Luning Wang, Shenglian Yao",
+        "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202512229",
+        "doi": "10.1002/smll.202512229",
+        "checked_on": "2026-12-12",
+        "published": "2026-10-14",
+        "equal_contributors": [
+          "Hongyun Zhang",
+          "Xu Cheng",
+          "Zhiruo Yuan",
+          "Xingting Han"
+        ],
+        "corresponding_authors": [
+          "Yihui Zhang",
+          "Longwei Lv",
+          "Shenglian Yao"
+        ]
+      }
+    },
+    "129": {
       "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
       "url": "https://www.nature.com/articles/s41467-026-79749-2",
       "authors": "Yaozheng Wang¹, Wen Fan¹, Yiran Wang, Jingyan Zhang, Jie Xu, Pengcheng Zhao, Zehua Xiang, Xiaowen Zhang, Shaotong Zhang, Ruyue Zhong, Xiang Lin, Zhongyi Nie, Yuefang Zhao, Kedong Wu, Denghua Wu, Chong Zhang, Yipeng Lu, Guoqing Cui*, Mengdi Han*",
       "evidence": {
-        "id": 128,
+        "id": 129,
         "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
         "authors": "Yaozheng Wang, Wen Fan, Yiran Wang, Jingyan Zhang, Jie Xu, Pengcheng Zhao, Zehua Xiang, Xiaowen Zhang, Shaotong Zhang, Ruyue Zhong, Xiang Lin, Zhongyi Nie, Yuefang Zhao, Kedong Wu, Denghua Wu, Chong Zhang, Yipeng Lu, Guoqing Cui, Mengdi Han",
         "source": "User-provided accepted manuscript metadata, 2026-10-28",
@@ -1712,12 +1738,12 @@
         "publisher_url_source": "User provided on 2026-11-24; scheduled publisher availability 2026-11-30."
       }
     },
-    "129": {
+    "130": {
       "title": "35 challenges in materials science being tackled by PIs under 35(ish) in 2026",
       "url": "https://www.sciencedirect.com/science/article/pii/S2590238526004911",
       "authors": "Vesna Bacheva, Hedan Bai, Sophia J. Bailey, Hanna L.B. Boström, Cécile Chazot, Neil Dolinski, Katharina Ehrmann, Fabian Eisenreich, Kenichi Endo, Kent J. Griffith, Thiago Guimaraes, Mengdi Han, Anastasiia Konovalova, Evelina Liarou, Madison Mooney, Suong Nguyen, Wei Ouyang, Lewis Owen, Kostas Parkatzidis, Lucas Polo da Fonseca, Julia Rho, Alonso Rosas-Hernández, Max A. Saccone, Manisha Samanta, Naveen Sisodia, Friedrich Stricker, Songsong Tang, Yi Wan, Mingyang Wei, Wenyang Xu, Yadong Xu, Weilai Yu, Yamin Zhang, Yirui Zhang, Wenjie Zhou, Hayley Wallen, Connor Wells*",
       "evidence": {
-        "id": 129,
+        "id": 130,
         "title": "35 challenges in materials science being tackled by PIs under 35(ish) in 2026",
         "authors": "Vesna Bacheva, Hedan Bai, Sophia J. Bailey, Hanna L.B. Boström, Cécile Chazot, Neil Dolinski, Katharina Ehrmann, Fabian Eisenreich, Kenichi Endo, Kent J. Griffith, Thiago Guimaraes, Mengdi Han, Anastasiia Konovalova, Evelina Liarou, Madison Mooney, Suong Nguyen, Wei Ouyang, Lewis Owen, Kostas Parkatzidis, Lucas Polo da Fonseca, Julia Rho, Alonso Rosas-Hernández, Max A. Saccone, Manisha Samanta, Naveen Sisodia, Friedrich Stricker, Songsong Tang, Yi Wan, Mingyang Wei, Wenyang Xu, Yadong Xu, Weilai Yu, Yamin Zhang, Yirui Zhang, Wenjie Zhou, Hayley Wallen, Connor Wells",
         "source": "Publisher PDF supplied by user",

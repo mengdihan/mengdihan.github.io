@@ -72,6 +72,23 @@
         "published_print": "2026-02"
       },
       "year_resolution": "Retain 2026 issue year; online-first date is in 2025."
+    },
+    "128": {
+      "title": "3D Microfluidic Networks Formed by Mechanically Guided Compressive Buckling for Large-Scale Perfused Tissue Culture",
+      "year": 2026,
+      "volume": "22",
+      "issue": "69",
+      "article_number": "e12229",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202512229",
+      "checked_on": "2026-12-12",
+      "crossref": {
+        "url": "https://api.crossref.org/works/10.1002/smll.202512229",
+        "volume": "22",
+        "issue": "69",
+        "article_number": "e12229",
+        "published_online": "2026-10-14",
+        "published_print": "2026-12"
+      }
     }
   },
   "maintenance_attempt": {

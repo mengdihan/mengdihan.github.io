@@ -25,7 +25,7 @@
     ],
     "note": "Keep the existing curated selection. Automatically include qualifying papers added after this rule was established (paper 127); historical additions remain explicit.",
     "excluded_paper_ids": [
-      129
+      130
     ]
   }
 }
