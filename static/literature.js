@@ -104,7 +104,10 @@
     if(!editionCache.has(key)){
       const reports=data.editions.filter(e=>all||ids.includes(e.id)).sort((a,b)=>b.id.localeCompare(a.id)),articles=new Map(),coverage=new Map();
       for(const report of reports){
-        for(const article of report.articles)if(!articles.has(feedbackId(article)))articles.set(feedbackId(article),article);
+        for(const article of report.articles){
+          const id=personalization.canonicalArticleId(article);
+          if(!articles.has(id))articles.set(id,article);
+        }
         for(const source of report.coverage){
           const total=coverage.get(source.journal)||{...source,readCount:0};
           total.readCount+=Number.isInteger(source.readCount)&&source.readCount>=0?source.readCount:0;

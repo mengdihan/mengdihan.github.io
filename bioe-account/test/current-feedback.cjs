@@ -149,6 +149,14 @@ test('All editions merges articles, deduplicates DOI using the newest record, an
 });
 
 
+test('Edition deduplication resolves preprint identifiers without changing existing feedback keys',()=>{
+ const old={id:'2611.21930v1'};
+ const current={id:'arxiv:2611.21930',doi:'https://doi.org/10.48550/arXiv.2611.21930'};
+ assert.equal(P.canonicalArticleId(old),P.canonicalArticleId(current));
+ assert.equal(P.key(old),'2611.21930v1');
+ assert.equal(P.canonicalArticleId({id:'10.64898/2026.12.10.772928v2'}),'10.64898/2026.12.10.772928');
+});
+
 test('Four marks include every article; Read Later alone filters without changing edition or search',async()=>{
  const all=new Set(['more','useful','irrelevant','later']);
  assert.equal(P.matchesFeedback(undefined,all),true);

@@ -1,6 +1,11 @@
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BioERadarPersonalization=factory();})(typeof window==='object'?window:this,function(){
   'use strict';
-  const key=a=>String(a.doi||a.id).trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/(10\.(?:21203|1101|64898)\/.*?)\/?v\d+$/,'$1').replace(/(^(?:arxiv:)?\d{4}\.\d{4,5})v\d+$/,'$1');
+  const key=a=>String(a.doi||a.id).trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/(10\.21203\/.*|10\.1101\/.*)\/v\d+$/,'$1');
+  const canonicalArticleId=article=>{
+    const id=key(article);
+    const arxiv=id.match(/^(?:arxiv:|10\.48550\/arxiv\.|https?:\/\/arxiv\.org\/abs\/)?(\d{4}\.\d{4,5})(?:v\d+)?$/);
+    return arxiv?'arxiv:'+arxiv[1]:id.replace(/^(10\.(?:21203|1101|64898)\/.*?)\/?v\d+$/,'$1');
+  };
   const stop=new Set('a an the of for to in on and or with by from as is are was were this that these those we our using via into study new based'.split(' '));
   const terms=a=>[...new Set(((a.title||'')+' '+(a.summary||'')).toLowerCase().match(/[a-z][a-z0-9-]{2,}/g)||[])].filter(t=>!stop.has(t));
   function rank(articles,feedback={},history=articles){
@@ -87,5 +92,5 @@
     else{const grouped=new Map();for(const e of latest.values()){if(!e.signals.length)continue;const g=grouped.get(e.key)||[];g.push(signalWeight(e.signals));grouped.set(e.key,g);}for(const [k,weights] of grouped)result[k]={signals:[],weight:weights.reduce((a,b)=>a+b,0)/weights.length};}
     return result;
   }
-  return{key,rank,rankPersonal,rankCommunity,communityTotals,personalTier,readLater,toggleReadLater,matchesFeedback,cutoff,beforeEdition,signalWeight,interestTitle,interests,withInterests};
+  return{key,canonicalArticleId,rank,rankPersonal,rankCommunity,communityTotals,personalTier,readLater,toggleReadLater,matchesFeedback,cutoff,beforeEdition,signalWeight,interestTitle,interests,withInterests};
 });
