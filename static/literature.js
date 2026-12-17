@@ -28,9 +28,6 @@
   const account=window.BioERadarAccount,personalization=window.BioERadarPersonalization;
   let feedback=Object.create(null),accountState={status:'loading',user:null},tooltipIndex=0;
   let displayedOrder=[],rankingHydrated=false;
-  const defaultEdition=edition.value;
-  const readLaterToggle=byId('lit-read-later-toggle');
-  let readLaterOnly=false,includeReadLater=true;
   const feedbackBoxes=[...document.querySelectorAll('[data-feedback-filter]')];
   const canReact=()=>accountState.status==='signed-in'&&rankingHydrated;
   const feedbackId=personalization.key;
@@ -56,7 +53,6 @@
     syncEditionPicker();
   };
   let editionPicker,editionSummary,editionCount,editionChoices=[];
-  let resetEditionSearch=()=>{};
   function syncEditionPicker(){
     if(!editionPicker)return;
     const ids=editionIds(),all=ids.includes('all')||data.editions.every(e=>ids.includes(e.id));
@@ -74,7 +70,6 @@
     const list=node('div','lit-edition-list'),groups=new Map(),rows=[];
     editionCount=node('p','lit-edition-count');editionCount.setAttribute('role','status');
     const noMatches=node('p','lit-edition-no-match','No matching editions.');noMatches.hidden=true;
-    resetEditionSearch=()=>{dateSearch.value='';rows.forEach(({label})=>label.hidden=false);for(const section of groups.values())section.hidden=false;noMatches.hidden=true;};
     dateSearch.addEventListener('input',()=>{
       const query=dateSearch.value.trim().toLowerCase();
       rows.forEach(({label,id})=>label.hidden=!id.toLowerCase().includes(query));
@@ -135,8 +130,6 @@
     const focused=document.activeElement,focusedArticle=focused?.closest('.lit-paper')?.dataset.id,focusedSignal=focused?.dataset.signal;
     const e=selected(),q=search.value.trim().toLocaleLowerCase();
     const feedbackFilter=new Set(feedbackBoxes.filter(box=>box.checked).map(box=>box.dataset.feedbackFilter)),version=sort.value==='personal'?'personal':'community';
-    if(includeReadLater)feedbackFilter.add('later');
-    readLaterToggle.setAttribute('aria-pressed',String(readLaterOnly));
     const positions=new Map(displayedOrder.map((id,i)=>[id,i]));
     // Keep membership as well as order stable when a mark is removed in a filtered list.
     const items=e.articles.filter(a=>(reorder===false?positions.has(a.id):personalization.matchesFeedback(feedback[feedbackId(a)],feedbackFilter))&&(!topic||articleTopicGroups(a).includes(topic))&&journals.has(sourceName(a.journal))&&(!q||[a.title,a.journal,a.summary,a.doi,...a.authors,...a.topics].join(' ').toLocaleLowerCase().includes(q)));
@@ -228,28 +221,9 @@
   byId('lit-journals-apply').addEventListener('click',()=>{journals=new Set(draft);render();dialog.close();});
   for(const id of ['lit-journals-close','lit-journals-cancel'])byId(id).addEventListener('click',()=>dialog.close());
   search.addEventListener('input',render);sort.addEventListener('change',render);edition.addEventListener('change',()=>{syncEditionPicker();setup();});
-  function resetFilters(){
-    resetEditionSearch();
-    if(editionPicker)editionPicker.open=false;
-    readLaterOnly=false;includeReadLater=true;
-    search.value='';setEditions([data.latest||defaultEdition]);sort.value=accountState.user?'personal':'community';
-    feedbackBoxes.forEach(box=>box.checked=box.dataset.feedbackFilter!=='irrelevant');
-    setup();draft=new Set(journals);
-  }
-  feedbackBoxes.forEach(box=>box.addEventListener('change',()=>{
-    readLaterOnly=false;includeReadLater=false;render();
-  }));
-  readLaterToggle.addEventListener('click',()=>{
-    if(readLaterOnly){resetFilters();return;}
-    if(editionPicker)editionPicker.open=false;
-    resetEditionSearch();
-    readLaterOnly=true;includeReadLater=true;
-    feedbackBoxes.forEach(box=>box.checked=false);
-    setEditions(['all']);setup();draft=new Set(journals);
-  });
-  byId('lit-filters-reset').addEventListener('click',resetFilters);
+  feedbackBoxes.forEach(box=>box.addEventListener('change',()=>render()));
   for(const [id,checked] of [['lit-marks-all',true],['lit-marks-clear',false]]){
-    byId(id).addEventListener('click',()=>{readLaterOnly=false;includeReadLater=checked;feedbackBoxes.forEach(box=>box.checked=checked);render();});
+    byId(id).addEventListener('click',()=>{feedbackBoxes.forEach(box=>box.checked=checked);render();});
   }
 
   document.querySelectorAll('[data-reading-version]').forEach(b=>b.addEventListener('click',()=>{version=b.dataset.readingVersion;sort.value='personal';render();}));

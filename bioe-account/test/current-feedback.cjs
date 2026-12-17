@@ -42,9 +42,9 @@ function ui(initial,extraReports=[],multiEdition=false){
   showModal(){this.open=true;}close(){this.open=false;}
  }
  const ids=new Map(),roots=[];const add=(id,tag='div',cls='')=>{const e=new Element(tag);e.id=id;e.className=cls;ids.set(id,e);roots.push(e);return e;};
- const names=['lit-data','lit-search','lit-edition','lit-sort','lit-results','lit-journals-dialog','lit-journals-open','lit-version-note','lit-count','lit-empty','lit-window','lit-coverage-list','lit-journals-options','lit-journals-selection','lit-journals-all','lit-journals-none','lit-journals-apply','lit-journals-close','lit-journals-cancel','lit-read-later-toggle','lit-filters-reset','lit-marks-all','lit-marks-clear','lit-sources-toggle','lit-sources-body','lit-recommendations-toggle','lit-recommendations-body','lit-account-signout','lit-account-name','lit-email-open','lit-feedback-status','lit-schedule-times'];
+ const names=['lit-data','lit-search','lit-edition','lit-sort','lit-results','lit-journals-dialog','lit-journals-open','lit-version-note','lit-count','lit-empty','lit-window','lit-coverage-list','lit-journals-options','lit-journals-selection','lit-journals-all','lit-journals-none','lit-journals-apply','lit-journals-close','lit-journals-cancel','lit-marks-all','lit-marks-clear','lit-sources-toggle','lit-sources-body','lit-recommendations-toggle','lit-recommendations-body','lit-account-signout','lit-account-name','lit-email-open','lit-feedback-status','lit-schedule-times'];
  names.forEach(id=>add(id));const topics=add('topics','div','lit-topics'),panel=add('account-panel','div','lit-account-panel'),help=add('help','div','lit-account-help');help.append(ids.get('lit-recommendations-toggle'),ids.get('lit-recommendations-body'));
- const boxes=['more','useful','irrelevant','unlabeled'].map(signal=>{const box=add('mark-'+signal,'input');box.dataset.feedbackFilter=signal;box.checked=true;return box;});
+ const boxes=['more','useful','irrelevant','later'].map(signal=>{const box=add('mark-'+signal,'input');box.dataset.feedbackFilter=signal;box.checked=true;return box;});
  const option=new Element('option');option.setAttribute('value','personal');ids.get('lit-sort').append(option);
  ids.get('lit-edition').value='2026-10-30';ids.get('lit-sort').value='community';
  ids.get('lit-data').content={textContent:JSON.stringify({editions:[{id:'2026-10-30',start:'2026-10-23 03:30',end:'2026-10-30 03:30',publishedAt:'2026-10-30T03:30:00+08:00',coverage:[{journal:'Science'}],articles:[paper('a',4),paper('b',3),paper('c',2),paper('d',1)]},...extraReports]})};
@@ -144,58 +144,29 @@ test('All editions merges articles, deduplicates DOI using the newest record, an
  const app=ui(undefined,[old]);assert.equal(app.order().length,4);
  app.ids.get('lit-edition').value='all';await app.trigger('lit-edition','change');assert.deepEqual(app.order(),['a','b','c','d','e']);assert.match(app.ids.get('lit-window').textContent,/All editions.*2026-10-16/);
  await app.click('e','later');await app.trigger('lit-sort','change');assert.equal(app.order()[0],'e');
- await app.trigger('lit-marks-clear','click');assert.deepEqual(app.order(),[]);await app.trigger('lit-read-later-toggle','click');assert.deepEqual(app.order(),['e']);
+ await app.trigger('lit-marks-clear','click');assert.deepEqual(app.order(),[]);app.boxes.find(box=>box.dataset.feedbackFilter==='later').checked=true;await app.trigger('mark-later','change');assert.deepEqual(app.order(),['e']);
  await app.trigger('lit-marks-all','click');app.ids.get('lit-edition').value='2026-10-30';await app.trigger('lit-edition','change');assert.equal(app.order().length,4);assert.equal(app.order().includes('e'),false);
 });
 
 
-test('Unlabeled means no reaction and no bookmark; four selected categories do not imply all',()=>{
- const defaults=new Set(['more','useful','unlabeled']);
- assert.equal(P.matchesFeedback(undefined,defaults),true);
- assert.equal(P.matchesFeedback({signals:['irrelevant']},defaults),false);
- assert.equal(P.matchesFeedback({signals:['more']},new Set(['unlabeled'])),false);
- assert.equal(P.matchesFeedback(P.toggleReadLater({signals:[]}),new Set(['unlabeled'])),false);
- assert.equal(P.matchesFeedback({signals:[]},new Set(['unlabeled'])),true);
-});
-test('Reset restores search, latest edition, sorting, all sources, topics and default mark selection',async()=>{
- const app=ui();app.ids.get('lit-search').value='missing';app.ids.get('lit-sort').value='date';
- await app.trigger('lit-marks-clear','click');assert.equal(app.order().length,0);
- await app.trigger('lit-filters-reset','click');
- assert.equal(app.ids.get('lit-search').value,'');assert.equal(app.ids.get('lit-sort').value,'personal');
- assert.deepEqual(app.boxes.filter(b=>b.checked).map(b=>b.dataset.feedbackFilter),['more','useful','unlabeled']);
- assert.equal(app.order().length,4);
-});
-
-
-test('Read Later switches a mixed filter to bookmarks only, including from checked defaults',async()=>{
- const app=ui();await app.click('b','later');await app.click('c','more');
- // The button starts inactive even though the default list includes bookmarks.
- assert.equal(app.ids.get('lit-read-later-toggle').getAttribute('aria-pressed'),'false');
- await app.trigger('lit-read-later-toggle','click');
- assert.deepEqual(app.boxes.filter(b=>b.checked),[]);assert.equal(app.ids.get('lit-read-later-toggle').getAttribute('aria-pressed'),'true');
- assert.deepEqual(app.order(),['b']);
- app.ids.get('lit-search').value='missing';app.ids.get('lit-sort').value='date';
- await app.trigger('lit-read-later-toggle','click');
- assert.equal(app.ids.get('lit-edition').value,'2026-10-30');assert.equal(app.ids.get('lit-search').value,'');assert.equal(app.ids.get('lit-sort').value,'personal');
- assert.equal(app.boxes.filter(b=>b.checked).length,3);assert.equal(app.order().length,4);assert.equal(app.ids.get('lit-read-later-toggle').getAttribute('aria-pressed'),'false');
- await app.trigger('lit-read-later-toggle','click');assert.deepEqual(app.order(),['b']);
- await app.trigger('lit-filters-reset','click');assert.equal(app.boxes.filter(b=>b.checked).length,3);
-});
-
-
-test('Read Later opens all editions and includes older bookmarks; toggling off restores reset defaults',async()=>{
+test('Four marks include every article; Read Later alone filters without changing edition or search',async()=>{
+ const all=new Set(['more','useful','irrelevant','later']);
+ assert.equal(P.matchesFeedback(undefined,all),true);
+ assert.equal(P.matchesFeedback(undefined,new Set()),false);
+ assert.equal(P.matchesFeedback({signals:['more']},new Set(['later'])),false);
  const old={id:'2026-10-23',start:'2026-10-16',end:'2026-10-23',coverage:[{journal:'Science'}],articles:[paper('old-bookmark')]};
  const app=ui(undefined,[old]);
  app.emit({feedback:{'old-bookmark':P.toggleReadLater({signals:[]}),b:P.toggleReadLater({signals:[]})}});
- await app.trigger('lit-read-later-toggle','click');
- assert.equal(app.ids.get('lit-edition').value,'all');assert.deepEqual(new Set(app.order()),new Set(['b','old-bookmark']));
- await app.trigger('lit-read-later-toggle','click');
- assert.equal(app.ids.get('lit-edition').value,'2026-10-30');assert.equal(app.order().includes('old-bookmark'),false);
- assert.deepEqual(app.boxes.filter(b=>b.checked).map(b=>b.dataset.feedbackFilter),['more','useful','unlabeled']);
+ await app.trigger('lit-marks-clear','click');
+ app.boxes.find(box=>box.dataset.feedbackFilter==='later').checked=true;
+ app.ids.get('lit-search').value='b';
+ await app.trigger('mark-later','change');
+ assert.deepEqual(app.order(),['b']);
+ assert.equal(app.ids.get('lit-search').value,'b');
+ assert.equal(app.ids.get('lit-edition').value,'2026-10-30');
 });
 
-
-test('edition checkbox picker combines chosen editions, deduplicates and handles All, none, reset and Read Later',async()=>{
+test('edition checkbox picker combines chosen editions, deduplicates and handles All, none and Read Later',async()=>{
  const old={id:'2026-10-23',start:'2026-10-16',end:'2026-10-23',coverage:[{journal:'Science'}],articles:[{...paper('a'),title:'Older duplicate'},paper('old')]};
  const app=ui(undefined,[old],true),select=app.ids.get('lit-edition'),picker=select.nextSibling;
  const inputs=picker.querySelectorAll('input').filter(input=>input.type==='checkbox');
@@ -211,10 +182,15 @@ test('edition checkbox picker combines chosen editions, deduplicates and handles
  const rows=picker.querySelectorAll('label').filter(l=>l.children[0]?.value!=='all');assert.equal(rows.filter(l=>!l.hidden).length,1);
  dateSearch.value='1999';await dateSearch.dispatch('input');assert.equal(picker.querySelector('.lit-edition-no-match').hidden,false);
  dateSearch.value='';await dateSearch.dispatch('input');
- await app.trigger('lit-filters-reset','click');assert.deepEqual(select.selectedOptions.map(o=>o.value),['2026-10-30']);
+ await choose('2026-10-30',true);
+ assert.deepEqual(select.selectedOptions.map(o=>o.value),['2026-10-30']);
  app.emit({feedback:{old:P.toggleReadLater({signals:[]})}});
- await app.trigger('lit-read-later-toggle','click');assert.equal(select.options.every(o=>o.selected),true);assert.deepEqual(app.order(),['old']);
- await app.trigger('lit-read-later-toggle','click');assert.deepEqual(select.selectedOptions.map(o=>o.value),['2026-10-30']);
+ await app.trigger('lit-marks-clear','click');
+ app.boxes.find(box=>box.dataset.feedbackFilter==='later').checked=true;
+ await app.trigger('mark-later','change');
+ assert.deepEqual(app.order(),[]);
+ await choose('all',true);
+ assert.deepEqual(app.order(),['old']);
 });
 
 

@@ -20,7 +20,7 @@ def rebuild_literature(root):
     header=copy.deepcopy(html.document_fromstring((root/'publications/index.html').read_bytes()).xpath('//header[contains(@class,"lab-header")]')[0])
     tree=html.document_fromstring('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BioE Radar Beta — Mengdi Han Research Group</title><meta name="description" content="Weekly literature on wireless implants, magnetic systems, wearable devices, bioelectronics and micromechanical sensing."></head><body class="lab-literature-page"></body></html>')
     head=tree.find('head');body=tree.find('body');body.append(header)
-    head.append(html.Element('link',rel='canonical',href='https://hanmd1990.github.io/BioE_Radar/'))
+    head.append(html.Element('link',rel='canonical',href='https://hmd-lab.com/BioE_Radar/'))
     head.append(html.Element('link',rel='icon',href='/images/brand/site-icon.png'))
     for name in ('site.css','hmd-color.css','literature.css'):
         v=hashlib.sha256((root/'static'/name).read_bytes()).hexdigest()[:12]
@@ -50,9 +50,7 @@ def rebuild_literature(root):
         sort_select.append(option)
     for el in main.xpath('.//div[@class="lit-reader-tools"]'):
         el.getparent().remove(el)
-    feedback_filters=html.fragment_fromstring('''<fieldset class="lit-mark-filters" aria-label="Filter by my marks"><div class="lit-mark-options"><div class="lit-mark-actions"><button type="button" id="lit-marks-all">All</button><button type="button" id="lit-marks-clear">Clear</button></div><label><input type="checkbox" data-feedback-filter="more" checked>Like</label><label><input type="checkbox" data-feedback-filter="useful" checked>Useful</label><label><input type="checkbox" data-feedback-filter="irrelevant">Not Relevant</label><label><input type="checkbox" data-feedback-filter="unlabeled" checked>Unlabeled</label><button type="button" id="lit-read-later-toggle" class="lit-read-later-filter" aria-pressed="false"><svg viewBox="0 0 16 18" width="12" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 2h10v14l-5-3-5 3Z"></path></svg>Read Later</button></div></fieldset>''')
-    reset=html.Element('button',type='button',id='lit-filters-reset');reset.text='Reset filters'
-    feedback_filters.xpath('.//div[@class="lit-mark-options"]')[0].append(reset)
+    feedback_filters=html.fragment_fromstring('''<fieldset class="lit-mark-filters" aria-label="Filter by my marks"><div class="lit-mark-options"><div class="lit-mark-actions"><button type="button" id="lit-marks-all">All</button><button type="button" id="lit-marks-clear">Clear</button></div><label><input type="checkbox" data-feedback-filter="more" checked>Like</label><label><input type="checkbox" data-feedback-filter="useful" checked>Useful</label><label><input type="checkbox" data-feedback-filter="irrelevant" checked>Not relevant</label><label><input type="checkbox" data-feedback-filter="later" checked>Read Later</label></div></fieldset>''')
     main.xpath('.//div[@class="literature-tools"]')[0].append(feedback_filters)
     topline=main.xpath('.//div[@class="lit-intro-topline"]')[0]
     details.getparent().remove(details);topline.insert(1,details)
@@ -107,7 +105,7 @@ def rebuild_literature(root):
     path=root/'BioE_Radar/index.html';path.parent.mkdir(exist_ok=True);path.write_bytes(html.tostring(tree,encoding='utf-8',doctype='<!doctype html>'))
     # Preserve bookmarks to the original archive URL.
     legacy=root/'literature/index.html';legacy.parent.mkdir(exist_ok=True)
-    legacy.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BioE Radar</title><link rel="canonical" href="https://hanmd1990.github.io/BioE_Radar/"><meta http-equiv="refresh" content="0;url=/BioE_Radar/"></head><body><p>BioE Radar has moved. <a href="/BioE_Radar/">Open BioE Radar</a>.</p></body></html>',encoding='utf-8')
+    legacy.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BioE Radar</title><link rel="canonical" href="https://hmd-lab.com/BioE_Radar/"><meta http-equiv="refresh" content="0;url=/BioE_Radar/"></head><body><p>BioE Radar has moved. <a href="/BioE_Radar/">Open BioE Radar</a>.</p></body></html>',encoding='utf-8')
     # Add the public page to shared navigation after all other generators finish.
     for path in root.rglob('index.html'):
         if any(p in path.relative_to(root).parts for p in ('tools','work','outputs','.git','.github')):continue

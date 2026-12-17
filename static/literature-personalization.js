@@ -1,6 +1,6 @@
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BioERadarPersonalization=factory();})(typeof window==='object'?window:this,function(){
   'use strict';
-  const key=a=>String(a.doi||a.id).trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/(10\.21203\/.*|10\.1101\/.*)\/v\d+$/,'$1');
+  const key=a=>String(a.doi||a.id).trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'').replace(/(10\.(?:21203|1101|64898)\/.*?)\/?v\d+$/,'$1').replace(/(^(?:arxiv:)?\d{4}\.\d{4,5})v\d+$/,'$1');
   const stop=new Set('a an the of for to in on and or with by from as is are was were this that these those we our using via into study new based'.split(' '));
   const terms=a=>[...new Set(((a.title||'')+' '+(a.summary||'')).toLowerCase().match(/[a-z][a-z0-9-]{2,}/g)||[])].filter(t=>!stop.has(t));
   function rank(articles,feedback={},history=articles){
@@ -30,7 +30,8 @@
     if(encoded.length>2000)throw new Error('This article’s saved note is too long to add Read Later.');
     return {...entry,note:encoded};
   }
-  const matchesFeedback=(entry,selected)=>[...selected].some(signal=>signal==='unlabeled'?!(entry?.signals?.length||readLater(entry)):signal==='later'?readLater(entry):entry?.signals?.includes(signal));
+  const markFilters=['more','useful','irrelevant','later'];
+  const matchesFeedback=(entry,selected)=>markFilters.every(signal=>selected.has(signal))||[...selected].some(signal=>signal==='unlabeled'?!(entry?.signals?.length||readLater(entry)):signal==='later'?readLater(entry):entry?.signals?.includes(signal));
   const personalPriority=entry=>personalTier(entry?.signals)*2+(personalTier(entry?.signals)===0&&readLater(entry)?1:0);
   function rankPersonal(articles,feedback={},history=articles){
     return rank(articles,feedback,history).sort((a,b)=>

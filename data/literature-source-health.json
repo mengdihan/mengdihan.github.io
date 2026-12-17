@@ -1,75 +1,73 @@
 {
-  "checked_at": "2026-12-10T19:46:00.445022+00:00",
+  "checked_at": "2026-12-17T19:48:12+00:00",
   "window": {
-    "start": "2026-12-04 03:30",
-    "end": "2026-12-11 03:30",
-    "timezone": "Asia/Shanghai",
-    "discovery_lookback_days": 21
+    "start": "2026-12-11 03:30",
+    "end": "2026-12-18 03:30",
+    "timezone": "Asia/Shanghai"
   },
   "sources": [
     {
       "journal": "Science",
       "status": "partial",
-      "readCount": 124,
+      "readCount": 127,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 6,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher current and early-publication lists returned HTTP 403. Deposited summaries and abstracts support partial coverage. Article-specific Editor’s summary signatures remain unverified across the issue.",
+      "readCountDatePending": 4,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Science current and early lists returned HTTP 403; deposited and indexed abstracts support partial coverage. Individual official Editor’s summary signatures could not be verified exhaustively.",
       "publisherAttempts": [
         {
           "url": "https://www.science.org/toc/science/current",
           "httpStatus": 403,
-          "bytes": 5171
+          "bytes": 5120
         },
         {
           "url": "https://www.science.org/toc/science/early",
           "httpStatus": 403,
-          "bytes": 5166
+          "bytes": 5105
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:36:32.139477+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:31.039982+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 14,
+          "records": 15,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
-          "status": "ok",
-          "records": 122,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 114,
+          "records": 122,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 114,
+          "records": 118,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 124,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:32.139477+00:00"
+      "recordsRecovered": 127,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:31.039982+00:00"
     },
     {
       "journal": "Cell",
       "status": "partial",
-      "readCount": 53,
+      "readCount": 47,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 27,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 23,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher current and early-publication lists returned HTTP 403. Deposited summaries and abstracts support partial coverage.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/cell/issues",
@@ -82,7 +80,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:36:15.902060+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:42.243944+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -95,107 +93,112 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 35,
+          "records": 37,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 38,
+          "records": 32,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 28,
+          "records": 29,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 53,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:15.902060+00:00"
+      "recordsRecovered": 47,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:42.243944+00:00"
     },
     {
       "journal": "Nature",
       "status": "partial",
-      "readCount": 409,
+      "readCount": 423,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 11,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 3,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 8,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
-        {
-          "url": "https://www.nature.com/",
-          "httpStatus": 200,
-          "bytes": 240923
-        },
         {
           "url": "https://www.nature.com/nature/research-articles",
           "httpStatus": 200,
-          "bytes": 224040
+          "bytes": 222237
+        },
+        {
+          "url": "https://www.nature.com/nature/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 224606
+        },
+        {
+          "url": "https://www.nature.com/nature/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 219200
         },
         {
           "url": "https://www.nature.com/nature/articles",
           "httpStatus": 200,
-          "bytes": 209712
+          "bytes": 209466
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:36:20.713302+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:29.549130+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 404,
+          "records": 412,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 404,
+          "records": 412,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 408,
+          "records": 415,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 341,
+          "records": 381,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 409,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:20.713302+00:00"
+      "recordsRecovered": 423,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:29.549130+00:00"
     },
     {
       "journal": "Science Robotics",
       "status": "partial",
-      "readCount": 13,
+      "readCount": 12,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 1,
-      "detail": "Publisher current and early-publication lists returned HTTP 403. Deposited summaries and abstracts support partial coverage.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.science.org/toc/scirobotics/current",
           "httpStatus": 403,
-          "bytes": 5190
+          "bytes": 5136
         },
         {
           "url": "https://www.science.org/toc/scirobotics/early",
           "httpStatus": 403,
-          "bytes": 5182
+          "bytes": 5121
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:36:24.612733+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:34.264783+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -206,49 +209,48 @@
         {
           "service": "Crossref",
           "query": "pub",
-          "status": "ok",
-          "records": 13,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 13,
+          "records": 12,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 13,
+          "records": 12,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 13,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:24.612733+00:00"
+      "recordsRecovered": 12,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:34.264783+00:00"
     },
     {
       "journal": "Science Translational Medicine",
       "status": "partial",
-      "readCount": 27,
+      "readCount": 26,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher current and early-publication lists returned HTTP 403. Deposited summaries and abstracts support partial coverage.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited. Publisher access was blocked; deposited/indexed abstracts were used where available.",
       "publisherAttempts": [
         {
           "url": "https://www.science.org/toc/stm/current",
           "httpStatus": 403,
-          "bytes": 5160
+          "bytes": 5107
         },
         {
           "url": "https://www.science.org/toc/stm/early",
           "httpStatus": 403,
-          "bytes": 5152
+          "bytes": 5092
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:36:27.246117+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:31.005399+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -261,111 +263,73 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 27,
+          "records": 26,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 27,
+          "records": 26,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 27,
+          "records": 26,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 27,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:27.246117+00:00"
+      "recordsRecovered": 26,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:31.005399+00:00"
     },
     {
       "journal": "Nature Biomedical Engineering",
       "status": "partial",
-      "readCount": 17,
+      "readCount": 23,
       "readCountIsLowerBound": true,
       "readCountDatePending": 3,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 1,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natbiomedeng/research-articles",
           "httpStatus": 200,
-          "bytes": 208782
-        }
-      ],
-      "lastMetadataScanAt": "2026-12-10T19:39:13.282906+00:00",
-      "metadataAttempts": [
-        {
-          "service": "Crossref",
-          "query": "online-pub",
-          "status": "error",
-          "detail": "HTTP Error 429: Too Many Requests"
+          "bytes": 208949
         },
         {
-          "service": "Crossref",
-          "query": "pub",
-          "status": "ok",
-          "records": 17,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "created",
-          "status": "ok",
-          "records": 17,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Europe PMC",
-          "status": "ok",
-          "records": 15,
-          "pagination_exhausted": true
-        }
-      ],
-      "recordsRecovered": 17,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:13.282906+00:00"
-    },
-    {
-      "journal": "Nature Biotechnology",
-      "status": "partial",
-      "readCount": 24,
-      "readCountIsLowerBound": true,
-      "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
-      "publisherAttempts": [
-        {
-          "url": "https://www.nature.com/nbt/research-articles",
+          "url": "https://www.nature.com/natbiomedeng/research-articles?page=2",
           "httpStatus": 200,
-          "bytes": 219026
+          "bytes": 209319
+        },
+        {
+          "url": "https://www.nature.com/natbiomedeng/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 209626
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:39:13.218133+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:34.384869+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 24,
+          "records": 20,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 24,
+          "records": 20,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 24,
+          "records": 20,
           "pagination_exhausted": true
         },
         {
@@ -375,46 +339,115 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 24,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:13.218133+00:00"
+      "recordsRecovered": 23,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:34.384869+00:00"
     },
     {
-      "journal": "Nature Cardiovascular Research",
+      "journal": "Nature Biotechnology",
       "status": "partial",
-      "readCount": 28,
+      "readCount": 31,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 2,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 9,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
-          "url": "https://www.nature.com/natcardiovascres/research-articles",
+          "url": "https://www.nature.com/nbt/research-articles",
           "httpStatus": 200,
-          "bytes": 207460
+          "bytes": 218870
+        },
+        {
+          "url": "https://www.nature.com/nbt/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 219247
+        },
+        {
+          "url": "https://www.nature.com/nbt/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 219326
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:39:25.460030+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:49.795314+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 28,
+          "records": 22,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 28,
+          "records": 22,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 28,
+          "records": 22,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 30,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 31,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:49.795314+00:00"
+    },
+    {
+      "journal": "Nature Cardiovascular Research",
+      "status": "partial",
+      "readCount": 28,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 6,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
+      "publisherAttempts": [
+        {
+          "url": "https://www.nature.com/natcardiovascres/research-articles",
+          "httpStatus": 200,
+          "bytes": 207151
+        },
+        {
+          "url": "https://www.nature.com/natcardiovascres/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 209417
+        },
+        {
+          "url": "https://www.nature.com/natcardiovascres/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 209809
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:36:49.725077+00:00",
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 22,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 22,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 22,
           "pagination_exhausted": true
         },
         {
@@ -425,45 +458,54 @@
         }
       ],
       "recordsRecovered": 28,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:25.460030+00:00"
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:49.725077+00:00"
     },
     {
       "journal": "Nature Electronics",
       "status": "partial",
-      "readCount": 7,
+      "readCount": 23,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natelectron/research-articles",
           "httpStatus": 200,
-          "bytes": 207836
+          "bytes": 207348
+        },
+        {
+          "url": "https://www.nature.com/natelectron/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 208052
+        },
+        {
+          "url": "https://www.nature.com/natelectron/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 205531
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:37.263571+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:54.617846+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
-          "status": "ok",
-          "records": 7,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 7,
+          "records": 23,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 7,
+          "records": 23,
           "pagination_exhausted": true
         },
         {
@@ -473,26 +515,36 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 7,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:37.263571+00:00"
+      "recordsRecovered": 23,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:36:54.617846+00:00"
     },
     {
       "journal": "Nature Mechanical Engineering",
       "status": "unavailable",
       "readCount": null,
-      "readCountIsLowerBound": false,
-      "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountIsLowerBound": true,
+      "readCountDatePending": null,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "No qualifying bibliographic record was retrieved through the publisher listing or the journal metadata checks; publication coverage is unavailable.",
+      "detail": "No article records could be confirmed from the available publisher and index responses. The weekly publication count is unknown.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natmecheng/",
           "httpStatus": 200,
-          "bytes": 116514
+          "bytes": 116144
+        },
+        {
+          "url": "https://www.nature.com/natmecheng/?page=2",
+          "httpStatus": 200,
+          "bytes": 116155
+        },
+        {
+          "url": "https://www.nature.com/natmecheng/?page=3",
+          "httpStatus": 200,
+          "bytes": 116155
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:42:03.812673+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:36:54.603892+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -525,40 +577,49 @@
     {
       "journal": "Nature Machine Intelligence",
       "status": "partial",
-      "readCount": 19,
+      "readCount": 25,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 1,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natmachintell/research-articles",
           "httpStatus": 200,
-          "bytes": 208072
+          "bytes": 207927
+        },
+        {
+          "url": "https://www.nature.com/natmachintell/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 208047
+        },
+        {
+          "url": "https://www.nature.com/natmachintell/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 208909
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:37.295846+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:03.566997+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
-          "status": "ok",
-          "records": 19,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 19,
+          "records": 25,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 19,
+          "records": 25,
           "pagination_exhausted": true
         },
         {
@@ -568,32 +629,101 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 19,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:37.295846+00:00"
+      "recordsRecovered": 25,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:03.566997+00:00"
     },
     {
       "journal": "Nature Materials",
       "status": "partial",
-      "readCount": 45,
+      "readCount": 49,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 22,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 18,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 1,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/nmat/research-articles",
           "httpStatus": 200,
-          "bytes": 212501
+          "bytes": 212352
+        },
+        {
+          "url": "https://www.nature.com/nmat/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 214060
+        },
+        {
+          "url": "https://www.nature.com/nmat/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 214328
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:39:42.857040+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:03.187010+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 27,
+          "records": 31,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 31,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 31,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 47,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 49,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:03.187010+00:00"
+    },
+    {
+      "journal": "Nature Medicine",
+      "status": "partial",
+      "readCount": 57,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 17,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
+      "publisherAttempts": [
+        {
+          "url": "https://www.nature.com/nm/research-articles",
+          "httpStatus": 200,
+          "bytes": 213872
+        },
+        {
+          "url": "https://www.nature.com/nm/research-articles?page=2",
+          "httpStatus": 502,
+          "bytes": 332
+        },
+        {
+          "url": "https://www.nature.com/nm/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 220603
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:37:13.175355+00:00",
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 40,
           "pagination_exhausted": true
         },
         {
@@ -606,183 +736,162 @@
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 27,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Europe PMC",
-          "status": "ok",
-          "records": 45,
-          "pagination_exhausted": true
-        }
-      ],
-      "recordsRecovered": 45,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:42.857040+00:00"
-    },
-    {
-      "journal": "Nature Medicine",
-      "status": "partial",
-      "readCount": 41,
-      "readCountIsLowerBound": true,
-      "readCountDatePending": 2,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
-      "publisherAttempts": [
-        {
-          "url": "https://www.nature.com/nm/research-articles",
-          "httpStatus": 200,
-          "bytes": 213054
-        }
-      ],
-      "lastMetadataScanAt": "2026-12-10T19:36:44.891270+00:00",
-      "metadataAttempts": [
-        {
-          "service": "Crossref",
-          "query": "online-pub",
-          "status": "ok",
-          "records": 41,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "pub",
-          "status": "ok",
-          "records": 41,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "created",
-          "status": "ok",
           "records": 40,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 38,
+          "records": 57,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 41,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:44.891270+00:00"
+      "recordsRecovered": 57,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:13.175355+00:00"
     },
     {
       "journal": "Nature Methods",
       "status": "partial",
-      "readCount": 73,
+      "readCount": 86,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 24,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 2,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 4,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/nmeth/research-articles",
           "httpStatus": 200,
-          "bytes": 212100
+          "bytes": 214095
+        },
+        {
+          "url": "https://www.nature.com/nmeth/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 210724
+        },
+        {
+          "url": "https://www.nature.com/nmeth/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 214258
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:13.086361+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:17.352825+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
-          "status": "ok",
-          "records": 70,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 70,
+          "records": 81,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 71,
+          "records": 82,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 70,
+          "records": 80,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 73,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:13.086361+00:00"
+      "recordsRecovered": 86,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:17.352825+00:00"
     },
     {
       "journal": "Nature Nanotechnology",
       "status": "partial",
-      "readCount": 27,
+      "readCount": 42,
       "readCountIsLowerBound": true,
       "readCountDatePending": 4,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 1,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 2,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/nnano/research-articles",
           "httpStatus": 200,
-          "bytes": 213445
+          "bytes": 213202
+        },
+        {
+          "url": "https://www.nature.com/nnano/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 212809
+        },
+        {
+          "url": "https://www.nature.com/nnano/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 213228
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:41:11.202676+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:21.372048+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 27,
+          "records": 38,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 27,
+          "records": 38,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
-          "status": "ok",
-          "records": 27,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 26,
+          "records": 40,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 27,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:41:11.202676+00:00"
+      "recordsRecovered": 42,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:21.372048+00:00"
     },
     {
       "journal": "Nature Neuroscience",
       "status": "partial",
-      "readCount": 34,
+      "readCount": 35,
       "readCountIsLowerBound": true,
       "readCountDatePending": 7,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/neuro/research-articles",
           "httpStatus": 200,
-          "bytes": 216404
+          "bytes": 216248
+        },
+        {
+          "url": "https://www.nature.com/neuro/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 216031
+        },
+        {
+          "url": "https://www.nature.com/neuro/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 216548
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:10.227677+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:21.291016+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -812,46 +921,56 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 34,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:10.227677+00:00"
+      "recordsRecovered": 35,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:21.291016+00:00"
     },
     {
       "journal": "Nature Photonics",
       "status": "partial",
-      "readCount": 17,
+      "readCount": 18,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/nphoton/research-articles",
           "httpStatus": 200,
-          "bytes": 211892
+          "bytes": 211942
+        },
+        {
+          "url": "https://www.nature.com/nphoton/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 212415
+        },
+        {
+          "url": "https://www.nature.com/nphoton/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 212580
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:02.955216+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:21.753035+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 17,
+          "records": 18,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 17,
+          "records": 18,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 17,
+          "records": 18,
           "pagination_exhausted": true
         },
         {
@@ -861,26 +980,36 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 17,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:02.955216+00:00"
+      "recordsRecovered": 18,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:21.753035+00:00"
     },
     {
       "journal": "Nature Sensors",
       "status": "partial",
       "readCount": 12,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 1,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 1,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natsensors/articles",
           "httpStatus": 200,
-          "bytes": 200614
+          "bytes": 200460
+        },
+        {
+          "url": "https://www.nature.com/natsensors/articles?page=2",
+          "httpStatus": 200,
+          "bytes": 201936
+        },
+        {
+          "url": "https://www.nature.com/natsensors/articles?page=3",
+          "httpStatus": 200,
+          "bytes": 204783
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:02.921519+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:26.799184+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -911,7 +1040,7 @@
         }
       ],
       "recordsRecovered": 12,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:02.921519+00:00"
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:26.799184+00:00"
     },
     {
       "journal": "Nature Reviews Bioengineering",
@@ -919,24 +1048,33 @@
       "readCount": 5,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natrevbioeng/articles",
           "httpStatus": 200,
-          "bytes": 198492
+          "bytes": 198336
+        },
+        {
+          "url": "https://www.nature.com/natrevbioeng/articles?page=2",
+          "httpStatus": 200,
+          "bytes": 199949
+        },
+        {
+          "url": "https://www.nature.com/natrevbioeng/articles?page=3",
+          "httpStatus": 200,
+          "bytes": 200727
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:35.886851+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:35.915628+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
-          "status": "ok",
-          "records": 5,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
@@ -960,45 +1098,55 @@
         }
       ],
       "recordsRecovered": 5,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:35.886851+00:00"
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:35.915628+00:00"
     },
     {
       "journal": "Nature Reviews Electrical Engineering",
       "status": "partial",
-      "readCount": 4,
+      "readCount": 3,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natrevelectreng/reviews-and-analysis",
           "httpStatus": 200,
-          "bytes": 204448
+          "bytes": 204284
+        },
+        {
+          "url": "https://www.nature.com/natrevelectreng/reviews-and-analysis?page=2",
+          "httpStatus": 200,
+          "bytes": 204516
+        },
+        {
+          "url": "https://www.nature.com/natrevelectreng/reviews-and-analysis?page=3",
+          "httpStatus": 200,
+          "bytes": 202831
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:53.907143+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:40.004561+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 4,
+          "records": 3,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 4,
+          "records": 3,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 4,
+          "records": 3,
           "pagination_exhausted": true
         },
         {
@@ -1008,129 +1156,36 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 4,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:53.907143+00:00"
+      "recordsRecovered": 3,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:40.004561+00:00"
     },
     {
       "journal": "Nature Reviews Materials",
       "status": "partial",
-      "readCount": 11,
+      "readCount": 6,
       "readCountIsLowerBound": true,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/natrevmats/reviews-and-analysis",
           "httpStatus": 200,
-          "bytes": 208574
-        }
-      ],
-      "lastMetadataScanAt": "2026-12-10T19:40:35.483952+00:00",
-      "metadataAttempts": [
-        {
-          "service": "Crossref",
-          "query": "online-pub",
-          "status": "ok",
-          "records": 11,
-          "pagination_exhausted": true
+          "bytes": 208415
         },
         {
-          "service": "Crossref",
-          "query": "pub",
-          "status": "ok",
-          "records": 11,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "created",
-          "status": "ok",
-          "records": 11,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Europe PMC",
-          "status": "ok",
-          "records": 0,
-          "pagination_exhausted": true
-        }
-      ],
-      "recordsRecovered": 11,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:35.483952+00:00"
-    },
-    {
-      "journal": "Science Advances",
-      "status": "partial",
-      "readCount": 374,
-      "readCountIsLowerBound": true,
-      "readCountDatePending": 83,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 3,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
-      "publisherAttempts": [
-        {
-          "url": "https://www.science.org/toc/sciadv/current",
-          "httpStatus": 403,
-          "bytes": 5175
-        },
-        {
-          "url": "https://www.science.org/toc/sciadv/early",
-          "httpStatus": 403,
-          "bytes": 5168
-        }
-      ],
-      "lastMetadataScanAt": "2026-12-10T19:36:58.996763+00:00",
-      "metadataAttempts": [
-        {
-          "service": "Crossref",
-          "query": "online-pub",
-          "status": "ok",
-          "records": 0,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "pub",
-          "status": "ok",
-          "records": 373,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Crossref",
-          "query": "created",
-          "status": "ok",
-          "records": 332,
-          "pagination_exhausted": true
-        },
-        {
-          "service": "Europe PMC",
-          "status": "ok",
-          "records": 370,
-          "pagination_exhausted": true
-        }
-      ],
-      "recordsRecovered": 411,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:36:58.996763+00:00"
-    },
-    {
-      "journal": "Nature Communications",
-      "status": "partial",
-      "readCount": 810,
-      "readCountIsLowerBound": true,
-      "readCountDatePending": 32,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 3,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
-      "publisherAttempts": [
-        {
-          "url": "https://www.nature.com/ncomms/",
+          "url": "https://www.nature.com/natrevmats/reviews-and-analysis?page=2",
           "httpStatus": 200,
-          "bytes": 306100
+          "bytes": 208557
+        },
+        {
+          "url": "https://www.nature.com/natrevmats/reviews-and-analysis?page=3",
+          "httpStatus": 200,
+          "bytes": 209230
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:30.658637+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:45.209621+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1142,84 +1197,195 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 810,
+          "records": 6,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 810,
+          "records": 6,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 206,
+          "records": 0,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 810,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:30.658637+00:00"
+      "recordsRecovered": 6,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:45.209621+00:00"
     },
     {
-      "journal": "Proceedings of the National Academy of Sciences",
+      "journal": "Science Advances",
       "status": "partial",
-      "readCount": 372,
+      "readCount": 425,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 9,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 45,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 7,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
-          "url": "https://www.pnas.org/",
+          "url": "https://www.science.org/toc/sciadv/current",
           "httpStatus": 403,
-          "bytes": 5076
+          "bytes": 5116
+        },
+        {
+          "url": "https://www.science.org/toc/sciadv/early",
+          "httpStatus": 403,
+          "bytes": 5109
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:11.098423+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:37:54.627440+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 372,
+          "records": 0,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 372,
+          "records": 378,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 380,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 425,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:54.627440+00:00"
+    },
+    {
+      "journal": "Nature Communications",
+      "status": "partial",
+      "readCount": 918,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
+      "publisherAttempts": [
+        {
+          "url": "https://www.nature.com/ncomms/",
+          "httpStatus": 200,
+          "bytes": 306996
+        },
+        {
+          "url": "https://www.nature.com/ncomms/?page=2",
+          "httpStatus": 200,
+          "bytes": 307007
+        },
+        {
+          "url": "https://www.nature.com/ncomms/?page=3",
+          "httpStatus": 200,
+          "bytes": 307007
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:37:47.497597+00:00",
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 918,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "ok",
+          "records": 918,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 372,
+          "records": 918,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 360,
+          "records": 232,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 372,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:11.098423+00:00"
+      "recordsRecovered": 918,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:37:47.497597+00:00"
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "status": "partial",
+      "readCount": 348,
+      "readCountIsLowerBound": true,
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
+      "publisherAttempts": [
+        {
+          "url": "https://www.pnas.org/",
+          "httpStatus": 403,
+          "bytes": 5020
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:38:00.766599+00:00",
+      "metadataAttempts": [
+        {
+          "service": "Crossref",
+          "query": "online-pub",
+          "status": "ok",
+          "records": 348,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Crossref",
+          "query": "pub",
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "service": "Crossref",
+          "query": "created",
+          "status": "ok",
+          "records": 348,
+          "pagination_exhausted": true
+        },
+        {
+          "service": "Europe PMC",
+          "status": "ok",
+          "records": 337,
+          "pagination_exhausted": true
+        }
+      ],
+      "recordsRecovered": 348,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:00.766599+00:00"
     },
     {
       "journal": "Matter",
       "status": "partial",
-      "readCount": 38,
+      "readCount": 39,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 38,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 39,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/matter/articles-in-press",
@@ -1227,7 +1393,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:09.837553+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:06.067696+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1240,14 +1406,14 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 30,
+          "records": 33,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 20,
+          "records": 21,
           "pagination_exhausted": true
         },
         {
@@ -1257,18 +1423,18 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 38,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:09.837553+00:00"
+      "recordsRecovered": 39,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:06.067696+00:00"
     },
     {
       "journal": "Neuron",
       "status": "partial",
-      "readCount": 32,
+      "readCount": 34,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 14,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 15,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/neuron/issues",
@@ -1281,7 +1447,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:21.888830+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:05.523625+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1294,221 +1460,229 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 23,
+          "records": 28,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 25,
+          "records": 27,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 24,
+          "records": 23,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 32,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:21.888830+00:00"
+      "recordsRecovered": 34,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:05.523625+00:00"
     },
     {
       "journal": "Nature Protocols",
       "status": "partial",
-      "readCount": 16,
+      "readCount": 10,
       "readCountIsLowerBound": true,
       "readCountDatePending": 2,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
-          "url": "https://www.nature.com/nprot/research-articles",
+          "url": "https://www.nature.com/nprot/articles",
           "httpStatus": 200,
-          "bytes": 210820
+          "bytes": 213995
+        },
+        {
+          "url": "https://www.nature.com/nprot/articles?page=2",
+          "httpStatus": 200,
+          "bytes": 213474
+        },
+        {
+          "url": "https://www.nature.com/nprot/articles?page=3",
+          "httpStatus": 200,
+          "bytes": 215533
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:59.083577+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:10.752536+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 14,
+          "records": 8,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 14,
+          "records": 8,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 14,
+          "records": 8,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 16,
+          "records": 10,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 16,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:59.083577+00:00"
+      "recordsRecovered": 10,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:10.752536+00:00"
     },
     {
       "journal": "Advanced Materials",
       "status": "partial",
-      "readCount": 379,
+      "readCount": 366,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 35,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 4,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 5,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 2,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://onlinelibrary.wiley.com/toc/15214095/0/0",
           "httpStatus": 403,
-          "bytes": 5831
+          "bytes": 5769
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:25.097375+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:16.115459+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 373,
+          "records": 362,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 368,
+          "records": 361,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
-          "status": "ok",
-          "records": 379,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 342,
+          "records": 327,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 379,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:25.097375+00:00"
+      "recordsRecovered": 366,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:16.115459+00:00"
     },
     {
       "journal": "ACS Nano",
       "status": "partial",
-      "readCount": 200,
+      "readCount": 246,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 14,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 2,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 46,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://pubs.acs.org/toc/ancac3/0/0",
           "httpStatus": 403,
-          "bytes": 5095
+          "bytes": 5040
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:36.850252+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:30.721044+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 194,
+          "records": 201,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 194,
+          "records": 201,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
-          "status": "ok",
-          "records": 196,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 170,
+          "records": 234,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 200,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:36.850252+00:00"
+      "recordsRecovered": 246,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:30.721044+00:00"
     },
     {
       "journal": "Nano Letters",
       "status": "partial",
-      "readCount": 176,
+      "readCount": 197,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 21,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 34,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://pubs.acs.org/toc/nalefd/0/0",
           "httpStatus": 403,
-          "bytes": 5093
+          "bytes": 5038
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:37.859872+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:26.518415+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 165,
+          "records": 163,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 165,
+          "records": 163,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 167,
+          "records": 166,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 148,
+          "records": 185,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 176,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:37.859872+00:00"
+      "recordsRecovered": 197,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:26.518415+00:00"
     },
     {
       "journal": "Device",
@@ -1516,9 +1690,9 @@
       "readCount": 10,
       "readCountIsLowerBound": true,
       "readCountDatePending": 10,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/device/articles-in-press",
@@ -1526,7 +1700,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:44.986629+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:25.615684+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1539,7 +1713,7 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 6,
+          "records": 9,
           "pagination_exhausted": true
         },
         {
@@ -1557,17 +1731,17 @@
         }
       ],
       "recordsRecovered": 10,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:44.986629+00:00"
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:25.615684+00:00"
     },
     {
       "journal": "Biosensors and Bioelectronics",
       "status": "partial",
-      "readCount": 167,
+      "readCount": 166,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 115,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 103,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 2,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/biosensors-and-bioelectronics/articles-in-press",
@@ -1575,7 +1749,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:25.269770+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:29.767973+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1588,161 +1762,190 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 106,
+          "records": 98,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 72,
+          "records": 71,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 54,
+          "records": 63,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 167,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:25.269770+00:00"
+      "recordsRecovered": 166,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:29.767973+00:00"
     },
     {
       "journal": "Microsystems & Nanoengineering",
       "status": "partial",
-      "readCount": 6,
+      "readCount": 7,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 1,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/micronano/articles",
           "httpStatus": 200,
-          "bytes": 198943
+          "bytes": 198800
+        },
+        {
+          "url": "https://www.nature.com/micronano/articles?page=2",
+          "httpStatus": 200,
+          "bytes": 198993
+        },
+        {
+          "url": "https://www.nature.com/micronano/articles?page=3",
+          "httpStatus": 200,
+          "bytes": 199609
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:41:11.431258+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:37.420007+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 6,
+          "records": 7,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 6,
+          "records": 7,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
-          "status": "ok",
-          "records": 6,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 6,
+          "records": 7,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 6,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:41:11.431258+00:00"
+      "recordsRecovered": 7,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:37.420007+00:00"
     },
     {
       "journal": "npj Digital Medicine",
       "status": "partial",
-      "readCount": 93,
+      "readCount": 117,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 5,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 1,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/npjdigitalmed/articles",
           "httpStatus": 200,
-          "bytes": 187973
+          "bytes": 185614
+        },
+        {
+          "url": "https://www.nature.com/npjdigitalmed/articles?page=2",
+          "httpStatus": 200,
+          "bytes": 190549
+        },
+        {
+          "url": "https://www.nature.com/npjdigitalmed/articles?page=3",
+          "httpStatus": 200,
+          "bytes": 187401
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:05.594255+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:40.980485+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 93,
+          "records": 117,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 93,
+          "records": 117,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 93,
+          "records": 117,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
           "status": "ok",
-          "records": 19,
+          "records": 23,
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 93,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:05.594255+00:00"
+      "recordsRecovered": 117,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:40.980485+00:00"
     },
     {
       "journal": "npj Flexible Electronics",
       "status": "partial",
-      "readCount": 10,
+      "readCount": 14,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 1,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 3,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 0,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.nature.com/npjflexelectron/research-articles",
           "httpStatus": 200,
-          "bytes": 175527
+          "bytes": 175416
+        },
+        {
+          "url": "https://www.nature.com/npjflexelectron/research-articles?page=2",
+          "httpStatus": 200,
+          "bytes": 183057
+        },
+        {
+          "url": "https://www.nature.com/npjflexelectron/research-articles?page=3",
+          "httpStatus": 200,
+          "bytes": 198100
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:40:59.010614+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:40.719148+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 10,
+          "records": 14,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 10,
+          "records": 14,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 10,
+          "records": 14,
           "pagination_exhausted": true
         },
         {
@@ -1752,46 +1955,46 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 10,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:40:59.010614+00:00"
+      "recordsRecovered": 14,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:40.719148+00:00"
     },
     {
       "journal": "Advanced Functional Materials",
       "status": "partial",
-      "readCount": 590,
+      "readCount": 597,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 7,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 8,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 4,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://onlinelibrary.wiley.com/toc/16163028/0/0",
           "httpStatus": 403,
-          "bytes": 5828
+          "bytes": 5769
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:37:57.701854+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:39:00.863903+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 583,
+          "records": 589,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 560,
+          "records": 572,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 590,
+          "records": 597,
           "pagination_exhausted": true
         },
         {
@@ -1801,46 +2004,46 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 590,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:37:57.701854+00:00"
+      "recordsRecovered": 597,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:39:00.863903+00:00"
     },
     {
       "journal": "Advanced Healthcare Materials",
       "status": "partial",
-      "readCount": 142,
+      "readCount": 143,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 7,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 4,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 2,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://onlinelibrary.wiley.com/toc/21922659/0/0",
           "httpStatus": 403,
-          "bytes": 5832
+          "bytes": 5767
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:06.044264+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:50.420269+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 138,
+          "records": 134,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 129,
+          "records": 131,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 142,
+          "records": 143,
           "pagination_exhausted": true
         },
         {
@@ -1850,18 +2053,18 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 142,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:06.044264+00:00"
+      "recordsRecovered": 143,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:50.420269+00:00"
     },
     {
       "journal": "Sensors and Actuators A: Physical",
       "status": "partial",
-      "readCount": 455,
+      "readCount": 336,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 455,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 336,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/sensors-and-actuators-a-physical/articles-in-press",
@@ -1869,7 +2072,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:32.247586+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:49.705402+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1882,15 +2085,14 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 344,
+          "records": 336,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
-          "status": "ok",
-          "records": 134,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Europe PMC",
@@ -1899,8 +2101,8 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 455,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:32.247586+00:00"
+      "recordsRecovered": 336,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:49.705402+00:00"
     },
     {
       "journal": "Sensors and Actuators B: Chemical",
@@ -1908,9 +2110,9 @@
       "readCount": 436,
       "readCountIsLowerBound": true,
       "readCountDatePending": 436,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://www.sciencedirect.com/journal/sensors-and-actuators-b-chemical/articles-in-press",
@@ -1918,7 +2120,7 @@
           "bytes": 195
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:32.255990+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:38:55.044399+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1931,7 +2133,7 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 312,
+          "records": 305,
           "pagination_exhausted": true
         },
         {
@@ -1949,17 +2151,17 @@
         }
       ],
       "recordsRecovered": 436,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:32.255990+00:00"
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:38:55.044399+00:00"
     },
     {
       "journal": "IEEE Transactions on Biomedical Engineering",
       "status": "partial",
-      "readCount": 49,
+      "readCount": 48,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 35,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "readCountDatePending": 33,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 1,
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=10",
@@ -1967,7 +2169,7 @@
           "bytes": 15410
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:38:54.263182+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:39:01.136958+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -1979,15 +2181,14 @@
         {
           "service": "Crossref",
           "query": "pub",
-          "status": "ok",
-          "records": 27,
-          "pagination_exhausted": true
+          "status": "error",
+          "detail": "HTTP Error 429: Too Many Requests"
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 28,
+          "records": 27,
           "pagination_exhausted": true
         },
         {
@@ -1997,18 +2198,18 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 49,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:38:54.263182+00:00"
+      "recordsRecovered": 48,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:39:01.136958+00:00"
     },
     {
       "journal": "Journal of Microelectromechanical Systems",
       "status": "partial",
-      "readCount": 27,
+      "readCount": 29,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 27,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 29,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 0,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=84",
@@ -2016,7 +2217,7 @@
           "bytes": 15410
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:39:41.069365+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:39:09.173390+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
@@ -2029,62 +2230,63 @@
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 20,
+          "records": 21,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 10,
+          "records": 12,
           "pagination_exhausted": true
         },
         {
           "service": "Europe PMC",
-          "status": "error",
-          "detail": "The read operation timed out"
+          "status": "ok",
+          "records": 0,
+          "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 27,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:41.069365+00:00"
+      "recordsRecovered": 29,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:39:09.173390+00:00"
     },
     {
       "journal": "Journal of Micromechanics and Microengineering",
       "status": "partial",
-      "readCount": 17,
+      "readCount": 18,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 2,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountDatePending": 0,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 2,
-      "detail": "Publisher catalogue and public metadata inspected where accessible. The deduplicated count includes backfills and undated records. Full publisher coverage remains unverified.",
+      "detail": "Distinct publisher-directory and/or alternative indexed records were inspected. Exact online timestamps, publisher version coverage and coverage before the discovery lookback remain limited.",
       "publisherAttempts": [
         {
           "url": "https://iopscience.iop.org/journal/0960-1317",
           "httpStatus": 200,
-          "bytes": 251703
+          "bytes": 249925
         }
       ],
-      "lastMetadataScanAt": "2026-12-10T19:39:00.060279+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:39:09.193632+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "online-pub",
           "status": "ok",
-          "records": 17,
+          "records": 18,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "pub",
           "status": "ok",
-          "records": 10,
+          "records": 15,
           "pagination_exhausted": true
         },
         {
           "service": "Crossref",
           "query": "created",
           "status": "ok",
-          "records": 13,
+          "records": 12,
           "pagination_exhausted": true
         },
         {
@@ -2094,57 +2296,92 @@
           "pagination_exhausted": true
         }
       ],
-      "recordsRecovered": 17,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:00.060279+00:00"
+      "recordsRecovered": 18,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:39:09.193632+00:00"
     },
     {
       "journal": "Arxiv - Applied Physics",
-      "status": "partial",
-      "readCount": 44,
-      "readCountIsLowerBound": true,
+      "status": "complete",
+      "readCount": 65,
+      "readCountIsLowerBound": false,
       "readCountDatePending": 0,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 2,
-      "detail": "Official arXiv API returned 44 Applied Physics records, all checked against the half-open UTC posting window. The response contained the entire API result page.",
-      "publisherAttempts": [],
-      "lastMetadataScanAt": "2026-12-10T19:46:00.445022+00:00",
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:46:00.445022+00:00"
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 4,
+      "detail": "Applied Physics API returned all 65 records; 65 distinct submissions were inspected within the exact v1 UTC window (2026-12-10 19:30 to 2026-12-17 19:30). No claim of exhaustiveness for other arXiv categories.",
+      "publisherAttempts": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Aphysics.app-ph%20AND%20submittedDate%3A%5B202612101930%20TO%20202612171929%5D&start=0&max_results=100",
+          "httpStatus": 200,
+          "bytes": 162354
+        },
+        {
+          "url": "https://arxiv.org/list/physics.app-ph/recent",
+          "httpStatus": 200,
+          "bytes": 92814
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:48:12+00:00",
+      "metadataAttempts": [],
+      "recordsRecovered": 0,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:48:12+00:00"
     },
     {
       "journal": "bioRxiv - Bioengineering",
       "status": "partial",
-      "readCount": 43,
+      "readCount": 68,
       "readCountIsLowerBound": true,
-      "readCountDatePending": 11,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
-      "selectedCount": 2,
-      "detail": "Category-filtered API yielded 44 version records on two pages, 43 unique DOIs and 32 distinct v1 records. First postings and revisions were screened separately.",
-      "publisherAttempts": [],
-      "lastMetadataScanAt": "2026-12-10T19:46:00.445022+00:00",
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:46:00.445022+00:00"
+      "readCountDatePending": 9,
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
+      "selectedCount": 4,
+      "detail": "Three category-filtered API pages returned all 71 listed version records for the date range, representing 68 distinct DOIs. Date-only endpoints and versions without a first-posted date limit precise weekly coverage.",
+      "publisherAttempts": [
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-12-11/2026-12-18/0/json?category=bioengineering",
+          "httpStatus": 200,
+          "bytes": 69204
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-12-11/2026-12-18/30/json?category=bioengineering",
+          "httpStatus": 200,
+          "bytes": 70618
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-12-11/2026-12-18/60/json?category=bioengineering",
+          "error": "The read operation timed out"
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-12-11/2026-12-18/60/json?category=bioengineering",
+          "httpStatus": 200,
+          "bytes": 24998
+        }
+      ],
+      "lastMetadataScanAt": "2026-12-17T19:48:12+00:00",
+      "metadataAttempts": [],
+      "recordsRecovered": 0,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:48:12+00:00"
     },
     {
       "journal": "Research Square - Nature Portfolio",
       "status": "partial",
-      "readCount": 30,
+      "readCount": 80,
       "readCountIsLowerBound": true,
       "readCountDatePending": null,
-      "readCountBasis": "Distinct inspected article metadata, including backfill and unresolved dates, within the scanned source scope.",
+      "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
       "selectedCount": 1,
-      "detail": "Visible Nature Portfolio filter verified on three pages (30 cards), extending through 3 December. One preprint detail was reviewed with its portfolio badge. The displayed 6,044 is the catalogue total.",
+      "detail": "Visible Nature Portfolio filter and card labels verified across eight pages (80 distinct cards), 10–17 December. One matching detail page was verified. The 6,099 displayed count is for the catalogue. Prefix-wide Crossref discovery is excluded from the filter count.",
       "publisherAttempts": [],
-      "lastMetadataScanAt": "2026-12-10T19:39:39.675100+00:00",
+      "lastMetadataScanAt": "2026-12-17T19:40:44.899419+00:00",
       "metadataAttempts": [
         {
           "service": "Crossref",
           "query": "posted",
           "status": "ok",
-          "records": 11848,
+          "records": 11257,
           "pagination_exhausted": true
         }
       ],
-      "platformRecordsRecovered": 11848,
-      "lastSuccessfulMetadataScanAt": "2026-12-10T19:39:39.675100+00:00"
+      "platformRecordsRecovered": 11257,
+      "lastSuccessfulMetadataScanAt": "2026-12-17T19:40:44.899419+00:00"
     }
   ]
 }
