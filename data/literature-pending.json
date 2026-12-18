@@ -5,11 +5,13 @@
     {
       "title": "Eating battery noodles for in-body power",
       "requestedAt": "2026-12-18T01:11:05Z",
-      "status": "pending_source_verification",
+      "status": "published",
       "request": "User explicitly requested immediate addition to BioE Radar.",
-      "doi": null,
-      "url": null,
-      "reason": "Managed execution environment failed to start and no web-retrieval tool is available in this session. Identity, authors, article type, publication date and substantive content remain unverified. Do not fabricate metadata or mark as delivered."
+      "doi": "10.1126/science.aec8672",
+      "url": "https://www.science.org/doi/10.1126/science.aec8672",
+      "reason": "Published with the source and date confirmed via Science feed mirrors and with an excerpt-based summary. Complete authors and experimental details remain unverified.",
+      "edition": "2026-12-18",
+      "deploymentRun": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/50199696246"
     }
   ]
 }
