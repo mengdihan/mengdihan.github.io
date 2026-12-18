@@ -7,6 +7,30 @@
   "note": "Weekly discovery and verified backfill, using original online or preprint dates. Source counts reflect inspected records and limitations in this run, with partial coverage for publisher listings and article-specific Science editorial-summary attribution. Preprints have not been peer reviewed.",
   "articles": [
     {
+      "id": "10.1126/science.aec8672",
+      "title": "Eating battery noodles for in-body power",
+      "journal": "Science",
+      "date": "2026-12-17",
+      "authors": [],
+      "authorsComplete": false,
+      "url": "https://www.science.org/doi/10.1126/science.aec8672",
+      "type": "Research Article",
+      "relevance": 5,
+      "summary": "This study explores edible, noodle-shaped batteries as a way to power devices inside the body. The available abstract excerpt identifies bulky preinstalled batteries and the need for invasive replacement as barriers to smaller, longer-running devices. The excerpt does not provide enough detail to assess the battery design or in-body performance.",
+      "topics": [
+        "Ingestible electronics",
+        "In-body power"
+      ],
+      "readingBasis": "Science feed metadata and a partial abstract preview preserved in public feed mirrors. Full author list, experimental results, and full text were unavailable.",
+      "evidenceSources": [
+        "https://www.science.org/doi/10.1126/science.aec8672",
+        "https://github.com/mahoon2/custom_rss_feed/blob/43cc6968c9c97c60cd7156a93d591bd13e109129/CNSFeed.xml",
+        "https://github.com/evilgodfahim/dsop/blob/2ff5c2c2a013d99954d26733c8a106667e13f2c9/feeds/feed1.xml"
+      ],
+      "firstSeenAt": "2026-12-18T01:16:07Z",
+      "doi": "10.1126/science.aec8672"
+    },
+    {
       "id": "10.1126/science.aeg6262",
       "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
       "journal": "Science",
@@ -1555,7 +1579,7 @@
       "readCountIsLowerBound": true,
       "readCountDatePending": 4,
       "readCountBasis": "Unique inspected metadata in the accessible source scope, including backfill, updates and uncertain dates.",
-      "selectedCount": 1,
+      "selectedCount": 2,
       "detail": "Science current and early lists returned HTTP 403; deposited and indexed abstracts support partial coverage. Individual official Editor’s summary signatures could not be verified exhaustively.",
       "publisherAttempts": [
         {
