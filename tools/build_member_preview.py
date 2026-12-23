@@ -29,7 +29,7 @@ for section_id,label,chinese,people in groups:
         education=html.Element('p',{'class':'member-school'});education.text=english_school;card.append(education)
         chinese_name=html.Element('p',{'class':'member-chinese'});chinese_name.text=zh+(' · '+chinese_school if chinese_school else '');card.append(chinese_name)
         if name=='Mengdi Han':grid.append(card);continue
-        ids=[pid for pid in papers if is_first_author(name,pid)]
+        ids=[pid for pid in papers if is_first_author(name,pid) and pid not in roster.get("member_exclusions", {}).get(name, [])]
         ids.sort(reverse=True)
         details=html.Element('details',{'class':'member-publications'})
         summary=html.Element('summary');summary.text='Selected Publications'+(' ('+str(len(ids))+')' if ids else '');details.append(summary)

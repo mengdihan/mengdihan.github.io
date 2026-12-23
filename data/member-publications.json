@@ -122,13 +122,14 @@
           "Peking University / 北京大学"
         ],
         [
-          "Junjie Wang",
-          "王俊洁",
+          "Shengyu Tang",
+          "唐晟宇",
           "Peking University / 北京大学"
         ]
       ]
     ]
   ],
+  "member_exclusions": {"Yaozheng Wang": [129]},
   "member_paper_ids": {
     "Mengdi Han": [
       126,
@@ -179,7 +180,6 @@
       110
     ],
     "Yaozheng Wang": [
-      129,
       125,
       124,
       112,
@@ -238,7 +238,7 @@
     "Yanzhong Wang": [],
     "Yunling Li": [],
     "Penglai Yao": [],
-    "Junjie Wang": [],
+    "Shengyu Tang": [],
     "Wai Hong Chong": []
   },
   "evidence": {
@@ -968,7 +968,7 @@
     "Yanzhong Wang": "Undergraduate",
     "Yunling Li": "Undergraduate",
     "Penglai Yao": "Undergraduate",
-    "Junjie Wang": "Undergraduate",
+    "Shengyu Tang": "Undergraduate",
     "Wai Hong Chong": "Postdoc"
   }
 }
