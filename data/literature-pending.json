@@ -9,9 +9,17 @@
       "request": "User explicitly requested immediate addition to BioE Radar.",
       "doi": "10.1126/science.aec8672",
       "url": "https://www.science.org/doi/10.1126/science.aec8672",
-      "reason": "Published with the source and date confirmed via Science feed mirrors and with an excerpt-based summary. Complete authors and experimental details remain unverified.",
+      "reason": "The original 18 December edition has been corrected on the live site using the full deposited abstract, author list and first-online date verified in PubMed and Europe PMC. The publisher full text was unavailable.",
       "edition": "2026-12-18",
-      "deploymentRun": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/50199696246"
+      "deploymentRun": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/50199696246",
+      "verifiedAt": "2026-12-24T19:50:51.943301+00:00",
+      "verificationDeploymentRun": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/51655940106",
+      "verificationSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43204701/",
+        "https://europepmc.org/article/MED/43204701"
+      ],
+      "publicationDate": "2026-12-17",
+      "articleType": "Research Article"
     }
   ]
 }
