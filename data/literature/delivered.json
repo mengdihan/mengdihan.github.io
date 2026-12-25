@@ -10064,6 +10064,18 @@
       "first_delivered_at": "2026-12-24T19:50:51.943301+00:00",
       "delivery_channel": "BioE Radar live Pages",
       "deployment_run": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/51655940106"
+    },
+    {
+      "id": "10.1126/science.aee0655",
+      "doi": "10.1126/science.aee0655",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "first_publication_date": "2026-12-24",
+      "first_seen_at": "2026-12-25T09:18:47.578Z",
+      "first_delivered_edition": "2026-12-25",
+      "delivery_confirmed_on": "2026-12-25",
+      "first_delivered_at": "2026-12-25T09:20:05.708Z",
+      "delivery_channel": "BioE Radar live Pages",
+      "deployment_run": "https://github.com/mengdihan/mengdihan.github.io/actions/runs/51761818322"
     }
   ]
 }
