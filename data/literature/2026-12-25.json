@@ -7,6 +7,49 @@
   "note": "Weekly verified discovery and dated backfill. Publisher and alternative indexes provide partial coverage; see per-source evidence. Science editorial-summary attribution remains incomplete. All listed preprints have not been peer reviewed.",
   "articles": [
     {
+      "id": "10.1126/science.aee0655",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "journal": "Science",
+      "date": "2026-12-24",
+      "authors": [
+        "Alejandro Carnicer-Lombarte",
+        "Salim El Hadwe",
+        "Alexander J. Boys",
+        "Amparo Güemes",
+        "Anton Banta",
+        "Alice Giannotti",
+        "Tobias E. Naegele",
+        "Jiyoon Kim",
+        "Kesi Liang",
+        "Matthew K. Hogan",
+        "Jay Lesny Drake",
+        "Zixuan Lu",
+        "Philip J. Horner",
+        "Silvestro Micera",
+        "Damiano G. Barone",
+        "George G. Malliaras"
+      ],
+      "authorsComplete": true,
+      "url": "https://www.science.org/doi/10.1126/science.aee0655",
+      "type": "Research Article",
+      "relevance": 3,
+      "summary": "An implant on the pudendal nerve distinguished bladder and bowel signals in anesthetized and freely moving rats. The team used machine learning to decode urination and selective stimulation to modulate organ function. In rats with chronic spinal cord injury, the implant enabled proof-of-concept closed-loop bladder control.",
+      "topics": [
+        "Neural interfaces",
+        "Implantable bioelectronics",
+        "Closed-loop stimulation"
+      ],
+      "readingBasis": "Cambridge repository abstract and Science issue metadata via a journal digest. Full text and supplementary methods were not reviewed.",
+      "evidenceSources": [
+        "https://www.science.org/doi/10.1126/science.aee0655",
+        "https://www.repository.cam.ac.uk/items/9c01f618-a32e-495a-9f7f-e71c146e79ae",
+        "https://liugroupcornell.github.io/2026/12/24/2026-12-24/"
+      ],
+      "firstSeenAt": "2026-12-25T09:18:47.578Z",
+      "backfill": false,
+      "doi": "10.1126/science.aee0655"
+    },
+    {
       "id": "10.1126/science.aek3450",
       "title": "High-specific-power lead-free nonlinear pyroelectric generator",
       "journal": "Science",
@@ -1426,8 +1469,8 @@
       "readCountIsLowerBound": true,
       "readCountDatePending": 6,
       "readCountBasis": "Distinct inspected metadata, including discovery lookback data, revisions and unresolved article dates.",
-      "selectedCount": 2,
-      "detail": "Science current and early lists returned HTTP 403. Deposited abstracts supplied part of the coverage. Individual Editor’s summary signatures remain unverified.",
+      "selectedCount": 3,
+      "detail": "Science current and early lists returned HTTP 403. Deposited abstracts supplied part of the coverage. Individual Editor’s summary signatures remain unverified. The pudendal nerve study was added after manual verification of its abstract and bibliographic record.",
       "publisherAttempts": [
         {
           "url": "https://www.science.org/toc/science/current",

@@ -13,8 +13,8 @@
       "readCountIsLowerBound": true,
       "readCountDatePending": 6,
       "readCountBasis": "Distinct inspected metadata, including discovery lookback data, revisions and unresolved article dates.",
-      "selectedCount": 2,
-      "detail": "Science current and early lists returned HTTP 403. Deposited abstracts supplied part of the coverage. Individual Editor’s summary signatures remain unverified.",
+      "selectedCount": 3,
+      "detail": "Science current and early lists returned HTTP 403. Deposited abstracts supplied part of the coverage. Individual Editor’s summary signatures remain unverified. The pudendal nerve study was added after manual verification of its abstract and bibliographic record.",
       "publisherAttempts": [
         {
           "url": "https://www.science.org/toc/science/current",
